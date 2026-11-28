@@ -364,6 +364,9 @@ export const CATEGORIES: GraphCategory[] = [
       "CNN",
       "次元削減",
       "転移学習",
+      "フーリエニューラルオペレータ (Fourier neural operator, FNO)",
+      "ゼロショット推論 (zero-shot inference)",
+      "相対L2誤差 (relative L2 error)",
       "不確かさ",
       "リーディングエッジ幾何偏差 (leading-edge geometric deviation)",
       "ガウス過程 (Gaussian process, GP)",
@@ -671,6 +674,10 @@ export const CATEGORIES: GraphCategory[] = [
       "水平軸風車 (HAWT, horizontal axis wind turbine)",
       "サボニウス風車 (Savonius wind turbine)",
       "ダリウス型風車 (Darrieus wind turbine)",
+      "ブレード・後流干渉 (blade–wake interaction)",
+      "可変速運転 (variable-speed operation)",
+      "浮体式洋上風車 (floating offshore wind turbine, FOWT)",
+      "サージ・ピッチ連成運動 (coupled surge–pitch motion)",
       "デフレクタ (deflector)",
       "アクチュエータライン (actuator line)",
       "翼端渦 (tip vortex)",
@@ -1626,6 +1633,15 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "揚抗比 (lift-to-drag ratio)", to: "揚力係数 (lift coefficient, C_L)", label: "抗力で割った形" },
   { from: "着氷", to: "揚抗比 (lift-to-drag ratio)", label: "低下させる（Wang ら 2026・数値計算）" },
   { from: "半径方向のすきま (radial gap)", to: "圧力脈動 (pressure pulsation)", label: "広げるとボリュート内の高周波脈動が減る（Yang ら 2014・数値計算）" },
+  // --- 2026-11-29 配信（Rezaeiha ら 2018 / Dong ら 2026） ---
+  { from: "動的失速", to: "ブレード・後流干渉 (blade–wake interaction)", label: "続いて起こり、風下側の荷重変動を強める（Rezaeiha ら 2018・数値計算）" },
+  { from: "可変速運転 (variable-speed operation)", to: "周速比 (tip speed ratio)", label: "最適な周速比を保つ手段（Rezaeiha ら 2018）" },
+  { from: "可変速運転 (variable-speed operation)", to: "垂直軸風車 (VAWT)", label: "多くは一定回転で運転される（Rezaeiha ら 2018）" },
+  { from: "浮体式洋上風車 (floating offshore wind turbine, FOWT)", to: "サージ・ピッチ連成運動 (coupled surge–pitch motion)", label: "波や風で受ける運動" },
+  { from: "サージ・ピッチ連成運動 (coupled surge–pitch motion)", to: "ストローハル数 (Strouhal number)", label: "運動の周波数を St=fD/U∞ で無次元化（Dong ら 2026）" },
+  { from: "サージ・ピッチ連成運動 (coupled surge–pitch motion)", to: "ウェイクメアンダリング", label: "強まるとされる（Dong ら 2026 の導入部）" },
+  { from: "ゼロショット推論 (zero-shot inference)", to: "転移学習", label: "追加学習をしない場合の比較対象" },
+  { from: "フーリエニューラルオペレータ (Fourier neural operator, FNO)", to: "転移学習", label: "この論文では5 MW から22 MW へ転移" },
 
 ];
 

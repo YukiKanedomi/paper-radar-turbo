@@ -10709,6 +10709,74 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信の250件は候補から除いています。"
       },
       "afterword": "— 編集担当より：今日は載せる論文がありませんでした。無料で全文が読める論文は、ターボ機械から離れた話題に偏りがちで、近い話題は有料のことが多い、という検索の偏りを今日は実感しました。確かめられるものだけを載せる線引きは、これからも守ります。"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "published",
+      "headline": "縦型風車は回る速さに最適があり、乱れの効き方も運転点で逆になる定番（全文）と、揺れる浮体式風車の後流をAIで3次元に再現する最新（全文・プレプリント）",
+      "intro": "今日は『corner separation compressor』『blade flutter aeroelasticity』『supercritical CO2 turbomachinery』『wind turbine wake aerodynamics』『film cooling turbine heat transfer』『inlet distortion fan aerodynamics』（最新枠）と、これらに『diffuser stall pressure recovery』『cavitation pump impeller』を加えた語（定番枠）で探しました。定番枠は、全文を CC BY で読める垂直軸風車の論文（Rezaeiha ら 2018）を選びました。最新枠は、圧縮機の流れを扱う2026年の論文が2本ありましたが、プレプリント置き場（SSRN）にアクセスできず、抄録も取れなかったため載せられませんでした。代わりに、全文を取得できた arXiv のプレプリントから、浮体式洋上風車の後流の論文を選びました。",
+      "picked": [
+        {
+          "id": "doi:10.1016/j.enconman.2018.05.042",
+          "title": "垂直軸風車の空力性能の特徴づけ：運転条件の影響（Rezaeiha ら, 2018・全文・CC BY）",
+          "why": "周速比・レイノルズ数・乱れ強度を変えて、羽根まわりの流れ（動的失速など）と発電効率、後流の変化を調べた定番。全文と実図2枚（CC BY）で裏取りできた。2次元の非定常RANSという前提は本文に明記した。"
+        },
+        {
+          "id": "arxiv:2611.31789",
+          "title": "浮体式洋上風車の3次元の後流の再構成と風車の大きさをまたぐ転移（Dong ら, 2026・プレプリント・全文）",
+          "why": "揺れる風車の後流（渦・広がり・蛇行）を、2つの観測面から3次元で再現できるかを、計算でつくった後流で調べている。全文で裏取りでき、細かな渦の崩れが再現しきれない点も著者が書いている。図は arXiv の標準ライセンスのため概念図のみ。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "選び方についての正直な注記",
+          "note": "今日の最新枠の論文は、機械学習（ニューラルオペレータ）が主役の研究です。「流れの現象を主役にする」方針からは外れますが、全文で裏取りできる最新の候補が他に無く、後流の広がり・渦・蛇行といった流れの内容が中心に読めるため採用しました。説明では、AIの出来より流れの側（何が再現でき、何が弱まるか）を前に出しています。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠の Aerospace Science and Technology の2本（圧縮機の端壁整形によるコーナー剥離の抑制、環状翼列の失速前の境界層の揺らぎ）は、全文も抄録も入手できず、内容を確かめられないため見送りました。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは3体（再検証は2論文まとめて1体）でした。Rezaeiha 論文は1回目に med 5件・low 16件で、修正後の再検証は ok でした。Dong 論文は1回目に high 1件（比較対象の取り違え）・med 5件・low 9件で、修正後に med 1件（図のキャプション）が残ったため、これを直しました（再検証の low 6件も合わせて修正。キャプション修正だけの再検証はしていません）。low 指摘は指摘どおり修正しました。被引用数は、出典間でばらつくため出していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics"
+            ],
+            "hits": 14,
+            "note": "最新枠は14件（OA 10／抄録 4）。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 2ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics",
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 2／抄録 12）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信の250件は候補から除いています。"
+      },
+      "afterword": "— 編集担当より：縦型風車の論文で、風の乱れは「多いほど悪い」とも「多いほど良い」とも言えない、という点がなるほどでした。失速しやすい遅い回転では、乱れがあるほど流れが壁に付いたままになって出力が大きく上がり、最適な回転では、乱れが5%を超えると摩擦が増えて少し下がる、と論文は報告しています。もう1本の浮体式風車の論文では、AIが大きな流れの動きは再現できても、小さな渦の崩れ方は弱まる、と著者自身が書いていたのが印象に残りました。どちらも2次元の断面や計算上の「観測」での結果なので、実機でそのまま成り立つとは限らない点は、論文の前提として頭に置いておきたいです。"
     }
   ]
 }

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" font-family="'Hiragino Sans','Yu Gothic','Meiryo UI',sans-serif">
+  <rect width="860" height="380" fill="#faf9f5"/>
+  <!-- 水面 -->
+  <line x1="20" y1="300" x2="840" y2="300" stroke="#8aa5a0" stroke-width="1.5"/>
+  <path d="M20 300 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#8aa5a0" stroke-width="1" opacity="0.6"/>
+  <!-- 浮体 -->
+  <path d="M95 290 L185 290 L175 322 L105 322 Z" fill="#c9d6d3" stroke="#1a5e54" stroke-width="1.5"/>
+  <!-- タワー -->
+  <line x1="140" y1="290" x2="140" y2="120" stroke="#1a5e54" stroke-width="5" stroke-linecap="round"/>
+  <!-- ナセル・ロータ（円盤を横から見た線） -->
+  <rect x="120" y="112" width="30" height="12" fill="#1a5e54"/>
+  <line x1="120" y1="38" x2="120" y2="198" stroke="#1a5e54" stroke-width="4" stroke-linecap="round"/>
+  <text x="130" y="24" font-size="13" fill="#1a5e54">ロータ面（直径 D）</text>
+  <!-- ハブ高さ面 -->
+  <line x1="120" y1="118" x2="840" y2="118" stroke="#b4451f" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="560" y="106" font-size="13" fill="#b4451f">ハブ高さの水平面（紙面に垂直・横から見て線）</text>
+  <!-- 後流 -->
+  <path d="M120 38 C 260 36, 400 34, 560 32 S 760 30, 840 30 L 840 208 C 760 206, 600 204, 480 202 S 250 200, 120 198 Z" fill="#1a5e54" opacity="0.10" stroke="#1a5e54" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <!-- 後流の中心線（うねり） -->
+  <path d="M120 118 C 230 118, 270 104, 340 110 S 450 130, 530 122 S 640 106, 720 114 S 800 126, 840 120" fill="none" stroke="#1a5e54" stroke-width="2"/>
+  <text x="480" y="186" font-size="13" fill="#1a5e54">後流（速度の欠損域）</text>
+  <text x="480" y="170" font-size="12" fill="#1a5e54" opacity="0.85">中心線の上下のうねり＝変形のイメージ（蛇行は横方向）</text>
+  <!-- 流入 -->
+  <line x1="30" y1="118" x2="90" y2="118" stroke="#2c5fa3" stroke-width="2.2"/>
+  <polygon points="90,112 102,118 90,124" fill="#2c5fa3"/>
+  <text x="30" y="106" font-size="14" fill="#2c5fa3">流入風 U∞</text>
+  <!-- サージ -->
+  <line x1="90" y1="344" x2="190" y2="344" stroke="#444" stroke-width="1.5"/>
+  <polygon points="90,339 80,344 90,349" fill="#444"/>
+  <polygon points="190,339 200,344 190,349" fill="#444"/>
+  <text x="76" y="366" font-size="13" fill="#444">サージ（流れ方向の前後の動き）</text>
+  <!-- ピッチ -->
+  <path d="M 100 160 A 40 40 0 0 1 180 160" fill="none" stroke="#444" stroke-width="1.5"/>
+  <polygon points="180,160 174,152 185,154" fill="#444"/>
+  <polygon points="100,160 106,152 95,154" fill="#444"/>
+  <text x="196" y="170" font-size="13" fill="#444">ピッチ（前後に傾く動き）</text>
+  <!-- 注記 -->
+  <text x="840" y="20" font-size="13" text-anchor="end" fill="#444">浮体式洋上風車の模式図（側面）。紙面が中心面（y=0）。ロータは風上側</text>
+  <text x="840" y="372" font-size="12" text-anchor="end" fill="#b4451f">模式・実データではない（縮尺・形・うねりの大きさは任意）</text>
+</svg>
