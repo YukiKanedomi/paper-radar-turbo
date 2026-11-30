@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "date": "2026-12-01",
+      "status": "published",
+      "headline": "タービンの動翼と静翼のすきまを変えて損失を内訳ごとに数えた研究（全文・CC BY）と、遷音速圧縮機の翼端すき間と動静翼の間隔の影響を調べた最新（抄録ベース）",
+      "intro": "今日は最新枠を『surge rotating stall』『rotating stall inception spike』『secondary flow endwall turbomachinery』『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』の6語、定番枠を『tip clearance flow loss』『turbomachinery loss mechanisms』『shock boundary layer interaction compressor』『wake mixing unsteady turbomachinery』『boundary layer transition turbine blade』『corner separation compressor』『blade flutter aeroelasticity』『supercritical CO2 turbomachinery』の8語（被引用順1ページ目）で探しました。最新枠の2026年の圧縮機の論文のうち、失速発端の境界層の揺らぎを調べた1本は全文が読めるはずでしたが、置き場（SSRN）が自動取得を断ったため載せられませんでした。そこで、全文を CC BY で読める低圧タービンの論文（Oettinger ら 2021）を選び、最新枠は、出版社のページで抄録を確認できた遷音速圧縮機の論文（Sharifi 2026）を抄録ベースで載せました。どちらも動翼と静翼のすきま、翼端のすきまという幾何形状と損失の関係を扱う、流れの話です。",
+      "picked": [
+        {
+          "id": "doi:10.33737/jgpps/127834",
+          "title": "低圧タービンにおける軸方向間隙の大きさの影響の損失評価（Oettinger ら, 2021・全文・CC BY）",
+          "why": "動翼と静翼のすきまを3通りに変え、損失を境界層・後流・二次流れなどに分けて数えた研究。全文で裏取りでき、実図2枚（著者自身の図・CC BY）も載せられた。結果が調べた翼と運転条件に限られる点や、損失の区分が見た目の流れの種類による点は、著者の記述どおり本文に書いた。「定番」枠の抽出だが2021年掲載で、古典というよりは比較的新しい論文。"
+        },
+        {
+          "id": "doi:10.1007/s40997-026-01064-4",
+          "title": "遷音速軸流圧縮機の空力性能に対する翼端すき間と動静翼の軸方向間隔の影響（Sharifi, 2026・抄録ベース）",
+          "why": "翼端すき間を広げると圧力比・効率・失速余裕がどれだけ落ちるか、動静翼の間隔に最適域があるか、を数値計算で調べた研究。衝撃波と渦のぶつかり合いが上側スパンの主な損失とされる。出版社のページで抄録だけ確認でき、全文は読めていないため、抄録の範囲だけで控えめに書いた。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "選び方についての正直な注記",
+          "note": "今日の2本は、どちらも「動翼まわりのすきま・間隔」が主題です。最新枠のほうは抄録しか確認できないので、手法の細部や図は載せていません。定番枠の論文を全文で読めたので、軸方向の間隔が損失に効く理由（翼の中ほどと壁ぎわで傾向が逆になる）を、そちらで丁寧に説明しています。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠の Aerospace Science and Technology の論文（失速発端に向かう境界層の乱れの進展）は、置き場が自動取得を断ったため、全文も抄録も読めず見送りました。ほかの最新枠OA候補は、流れ現象が主役でない乱流理論やニューラルオペレータの論文でした。定番枠では、遷移の高揚力低圧タービン（Hodson & Howell 2005）などが有力でしたが、抄録を取れていないので選んでいません。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは3体（再検証は2論文まとめて1体）でした。Oettinger 論文は1回目に med 3件（二次流れの定義・著者の推論の帰属・「検証済み」の語）と low 5件、Sharifi 論文は high 1件（等エントロピー効率の定義の分子分母の取り違え）・med 2件・low 5件で、いずれも指摘どおり修正し、再検証は ok でした。再検証の low 3件（言い回しの帰属・限定）も指摘どおり修正しました（その修正だけの再検証はしていません）。被引用数は、信頼できる単一の値でないため出していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms"
+            ],
+            "hits": 15,
+            "note": "最新枠は15件（OA 6／抄録 9）。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 1ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 4／抄録 10）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信の252件は候補から除いています。"
+      },
+      "afterword": "— 編集担当より：今日のタービンの論文で、「すきまを詰めるのが良いのか広げるのが良いのか」に一つの答えが出ない理由が、なるほどでした。翼の中ほどでは、すきまが狭いと後流が出てすぐ次の翼にぶつかって損失が増え、壁ぎわでは逆にすきまが狭いほど損失が減る、と著者は報告しています。場所によって効き方が逆なので、足し合わせた結果は翼の細長さ（アスペクト比）などで変わりうる、と著者自身も書いていました。この結果は調べた1つの試験タービンについてのものなので、他の機械にそのまま当てはまるとは限らない点は覚えておきたいです。もう1本の圧縮機の論文は、抄録だけの確認ですが、翼端のすきまを0.3 mmから1.5 mmに広げるだけで失速余裕が12.1%から7.5%に縮むと書かれていて、数ミリ以下のすきまの大切さを感じました。"
+    },
+    {
       "date": "2026-11-30",
       "status": "skipped",
       "headline": "お休み — 全文を読めた多段圧縮機の機械学習論文が、2回の点検でも1か所の言い切りを直し切れず前号のまま",

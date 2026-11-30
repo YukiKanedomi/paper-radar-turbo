@@ -152,6 +152,10 @@ export const CATEGORIES: GraphCategory[] = [
     label: "損失機構",
     color: "#1a5e54",
     terms: [
+      "横方向渦度 (crosswise vorticity)",
+      "ウェイクねじれ (wake torsion)",
+      "ウェイク膨張 (wake dilation)",
+      "等エントロピー効率 (isentropic efficiency)",
       "直接エントロピー生成率 (DEPR)",
       "粘性エントロピー生成率 (VEPR)",
       "エントロピー生成",
@@ -237,6 +241,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ要素・装置",
     color: "#4a6fa5",
     terms: [
+      "全圧比 (total pressure ratio)",
       "逆流層 (reverse-flow layer)",
       "ベンチュリ管 (Venturi tube)",
       "可変静翼 (VSV)",
@@ -1643,6 +1648,11 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "ゼロショット推論 (zero-shot inference)", to: "転移学習", label: "追加学習をしない場合の比較対象" },
   { from: "フーリエニューラルオペレータ (Fourier neural operator, FNO)", to: "転移学習", label: "この論文では5 MW から22 MW へ転移" },
 
+  // --- 2026-12-01 配信（Oettinger ら 2021 / Sharifi 2026） ---
+  { from: "軸方向間隙", to: "端壁損失 (endwall loss)", label: "広いほど増える（Oettinger ら 2021・この翼で）" },
+  { from: "流れ方向渦度 (streamwise vorticity)", to: "二次流れ", label: "二次流れの渦の目印" },
+  { from: "横方向渦度 (crosswise vorticity)", to: "後流（ウェイク）", label: "境界層・後流の目印" },
+  { from: "等エントロピー効率 (isentropic efficiency)", to: "エントロピー生成", label: "損失が大きいほど低下" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
