@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "date": "2026-12-02",
+      "status": "published",
+      "headline": "ポンプの羽根車と静翼のすき間を広げると、静翼の圧力の揺れが約半分になる定番（全文）と、燃焼ガスの熱い筋を入口のどこに合わせるかで高圧タービンの熱負荷が変わる最新（抄録ベース）",
+      "intro": "今日は『shock boundary layer interaction compressor』『wake mixing unsteady turbomachinery』『boundary layer transition turbine blade』『corner separation compressor』『blade flutter aeroelasticity』『supercritical CO2 turbomachinery』（最新枠）と、『wind turbine wake aerodynamics』『film cooling turbine heat transfer』『inlet distortion fan aerodynamics』『diffuser stall pressure recovery』『cavitation pump impeller』『rotor stator interaction unsteady』『centrifugal compressor aerodynamics』『axial compressor aerodynamics』（定番枠・被引用順2ページ目）で探しました。定番枠は、1980年代の遠心ポンプの実験、Arndt らの動翼・静翼（ロータ・ステータ）干渉を選びました。全文は Caltech のリポジトリで公開されている学会発表版（ASME 88-GT-55）を読めましたが、論文誌版との細かな違いは確かめていません。最新枠は、高圧タービンの高温ストリーク（熱い筋）の論文（Dahal ら 2026）です。出版社のサイトは自動取得を断られて本文が読めず、抄録だけで書いたので、抄録ベースです。そのため今日は、1本が全文、1本が抄録ベースの号です。",
+      "picked": [
+        {
+          "id": "doi:10.1115/1.3262258",
+          "title": "ディフューザポンプにおけるロータ・ステータ干渉（Arndt ら, 1989・全文＝学会版）",
+          "why": "羽根車の羽根が通るたびに静翼の圧力と揚力がどれだけ揺れるかを、水の実験ではかった定番。すき間（1.5%と4.5%）・流量・静翼のスパン方向の違いまで、全文で数値を裏取りできた。図は ASME の著作物のため転載せず、概念図のみ。"
+        },
+        {
+          "id": "doi:10.1016/j.ast.2026.113910",
+          "title": "高圧タービン段における高温ストリークの半径方向の配置の影響（Dahal ら, 2026・抄録ベース）",
+          "why": "熱い筋がハブ側・中央・翼端側のどこに入るかで、熱負荷や二次流れがどう変わるかを調べた最新の計算研究。流れと熱が主役で、手法（単通路の位相シフト境界条件）は脇役。抄録の範囲だけで、数値や機構は足していない。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "選び方についての正直な注記",
+          "note": "最新枠の Dahal ら（2026）は、OpenAlex 上では CC BY の公開論文と表示されていますが、出版社のページも、大学リポジトリの PDF も、アクセスを断られて本文を取得できませんでした。そこで oa:false（抄録ベース）とし、抄録に無い数値・手法・結論は書いていません。実図も載せていません。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠の Sharifi 系の圧縮機の論文（遷音速圧縮機の翼端すき間の熱制御、粗さ付きの近失速流れなど）は、抄録が取れなかったり、昨日の号と主題が近かったりしたため見送りました。arXiv の最新候補は、SPH や希薄気体など、ターボ機械と無関係なものが中心でした。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは3体（Arndt ら、Dahal らの初回に各1体と、修正後の再検証を2論文まとめて1体）でした。Arndt ら論文は1回目に med 5件・low 9件で、主な med は「約3倍」の意味（揚力の変動分ではなく、羽根位置ごとに平均した揚力が定常揚力の最大約3倍）の言い違いでした。Dahal ら論文は med 1件・low 3件（hook の「翼の熱負荷」が抄録より限定的だった点など）でした。どちらも修正し、再検証は ok で、low 指摘 1 件（Arndt ら）も修正しました。被引用数は、出典間の照合をしていないため出していません。本文を取れなかったページの取得確認に、補助の取得エージェントを1体使っています。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery"
+            ],
+            "hits": 13,
+            "note": "最新枠は13件（OA 7／抄録 6）。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 2ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics",
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady",
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 3／抄録 11）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信の254件は候補から除いています。"
+      },
+      "afterword": "— 編集担当より：遠心ポンプの論文で、羽根と静翼のすき間を1.5%から4.5%に広げるだけで、前のほうの圧力の揺れが約半分になる、という数字がなるほどでした。もう一つ、静翼に「定常の力」しか考えないと、羽根が通るたびにその何倍もの力が一瞬かかる（論文では羽根位置ごとに平均した揚力が定常揚力の最大約3倍）ので、静翼が壊れた例があるのも納得でした。もう1本の高圧タービンの論文は、熱い筋の位置で熱負荷が変わるという話で、抄録だけなので具体的な数値までは分かりません。どちらも「羽根の列が近い・動いている」ことが、流れを時間とともに揺らす、という共通点があるように感じました。ただ、ポンプの実験は1種類の羽根車での結果なので、他の機械にそのまま当てはまるかは分かりません。"
+    },
+    {
       "date": "2026-12-01",
       "status": "published",
       "headline": "タービンの動翼と静翼のすきまを変えて損失を内訳ごとに数えた研究（全文・CC BY）と、遷音速圧縮機の翼端すき間と動静翼の間隔の影響を調べた最新（抄録ベース）",

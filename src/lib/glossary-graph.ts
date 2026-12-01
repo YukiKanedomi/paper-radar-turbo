@@ -288,6 +288,9 @@ export const CATEGORIES: GraphCategory[] = [
       "歪度 (skewness)",
       "レイノルズ数独立性 (Reynolds number independence)",
       "ロータ・ステータ干渉",
+      "ポテンシャル干渉 (potential interaction)",
+      "変動揚力 (fluctuating lift)",
+      "部分羽根 (partial blade)",
       "ロータ-ロータ干渉",
       "圧力脈動係数 (pressure pulsation coefficient, Cp)",
       "軸方向間隙",
@@ -411,6 +414,7 @@ export const CATEGORIES: GraphCategory[] = [
       "ボロノイ分割 (Voronoi tessellation)",
       "感圧塗料 (PSP, pressure-sensitive paint)",
       "遅延周期境界条件 (lagged periodic boundary condition)",
+      "位相シフト周期境界条件 (phase-shifted periodic boundary condition)",
       "パレート最適解 (Pareto front)",
       "一方向カップリング (one-way coupling)",
       "レイリー後方散乱ひずみセンシング (RBS)",
@@ -582,6 +586,7 @@ export const CATEGORIES: GraphCategory[] = [
       "N因子 (N-factor)",
       "熱伝達",
       "断熱壁 (adiabatic wall)",
+      "高温ストリーク (hot streak)",
       "等温壁 (isothermal wall)",
       "対流熱伝達係数",
       "フィルム冷却",
@@ -1653,6 +1658,14 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "流れ方向渦度 (streamwise vorticity)", to: "二次流れ", label: "二次流れの渦の目印" },
   { from: "横方向渦度 (crosswise vorticity)", to: "後流（ウェイク）", label: "境界層・後流の目印" },
   { from: "等エントロピー効率 (isentropic efficiency)", to: "エントロピー生成", label: "損失が大きいほど低下" },
+
+  // --- 2026-12-02 配信（Arndt ら 1989 / Dahal ら 2026） ---
+  { from: "ポテンシャル干渉 (potential interaction)", to: "ロータ・ステータ干渉", label: "干渉の二つの機構の一つ（もう一つは後流）" },
+  { from: "変動揚力 (fluctuating lift)", to: "ロータ・ステータ干渉", label: "静翼にかかる周期的な荷重変動として現れる" },
+  { from: "部分羽根 (partial blade)", to: "羽根車（インペラ）", label: "羽根車を構成する羽根の一種" },
+  { from: "高温ストリーク (hot streak)", to: "熱伝達", label: "翼の熱負荷の偏りを生む" },
+  { from: "二次流れ", to: "高温ストリーク (hot streak)", label: "高温流体の再配分を左右する" },
+  { from: "位相シフト周期境界条件 (phase-shifted periodic boundary condition)", to: "ロータ・ステータ干渉", label: "翼枚数が違う段の非定常を1通路で扱う" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
