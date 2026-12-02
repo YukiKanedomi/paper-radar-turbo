@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "date": "2026-12-03",
+      "status": "published",
+      "headline": "翼端のすき間から漏れる流れの損失の正体は「向きの違う流れの混合」という定番（抄録ベース）と、横風でエンジン入口の中が剥がれる流量を決めるのは意外にもスピナの位置という最新（抄録ベース）",
+      "intro": "今日は『wind turbine wake aerodynamics』『film cooling turbine heat transfer』『inlet distortion fan aerodynamics』『diffuser stall pressure recovery』『cavitation pump impeller』『rotor stator interaction unsteady』（最新枠）と、『turbine aerodynamics』『surge rotating stall』『rotating stall inception spike』『secondary flow endwall turbomachinery』『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』『shock boundary layer interaction compressor』（定番枠・被引用順3ページ目）で探しました。検索先の OpenAlex が一時的に応答しない（503）場面が何度かあり、いくつかの語は取りこぼしています。今日の2本はどちらも、出版社のページから本文を取得できなかったため、抄録の範囲だけで書いた「抄録ベース」の号です。最新枠は、圧縮機のファンと入口の流れを調べた2025年の論文（Chennuru ら）を、定番枠は、翼端すき間による損失の簡易モデルを示した1994年の論文（Storer と Cumpsty）を選びました。どちらも流れの現象が主役です。",
+      "picked": [
+        {
+          "id": "doi:10.1115/1.2929457",
+          "title": "軸流圧縮機の翼端すき間損失の近似的な解析と予測の方法（Storer・Cumpsty, 1994・抄録ベース）",
+          "why": "翼端のすき間を抜ける漏れ流れによる損失を、速さが近く向きの異なる流れの混合として整理した定番。与えた形状では損失がすき間と翼高さの比にほぼ比例する、とも述べている。本文は読めていないので、抄録の範囲だけで書き、概念図1枚を添えた。"
+        },
+        {
+          "id": "doi:10.1115/1.4070233",
+          "title": "横風時の入口歪みに対するファンの空力の影響（Chennuru ら, 2025・抄録ベース）",
+          "why": "横風でエンジン入口（インテーク）の中の流れが剥がれる流量を、ファンの運転点がどう左右するかを3次元の非定常CFDで調べた論文。決め手は平均流量で、短いインテークで剥離が遅れる理由はファンの吸込みではなくスピナの位置だった、と抄録は述べる。本文は読めていないので、抄録の範囲だけで書いた。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "今日は2本とも抄録ベース",
+          "note": "最新枠の OA 候補（ファンのハブ側すき間の論文と、今回選んだ論文）は、どちらも本文のダウンロードが拒否されました（アクセス不可）。ファンのハブ側すき間の論文は抄録も入手できず見送り、今回の論文は出版社の抄録が取れたので抄録ベースで載せています（出版社の分類は OA ですが、本文を読んでいないので、画面の印は「抄録ベース」です）。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "定番枠では、ほかに翼端すき間の論文（Booth ら 1982、Krishnababu ら 2008）も抄録まで確認できましたが、今日は損失の機構を一番はっきり述べている Storer・Cumpsty を選びました。風車・制御・燃焼の論文は、流れの現象が主役ではない（または今日の主役から外れる）ので選びませんでした。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは2体（初回と再検証。2論文まとめて）でした。1回目は2論文とも med 4件（図の描き方、用語の説明の不足、抄録にない論理の補い など）と low 10件で、すべて修正しました。再検証は2論文とも ok で、残った low 5件（言い回しの調整）も修正しました（low だけの修正のための再検証はしていません）。被引用数は、単一の出典でしか確認できないため出していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics",
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady"
+            ],
+            "hits": 9,
+            "note": "最新枠は9件（OA 2／抄録 7）。OpenAlex が503を返した語（diffuser stall pressure recovery、cavitation pump impeller、rotor stator interaction unsteady）は取得できていません。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 3ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "turbine aerodynamics",
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 3／抄録 11）。OpenAlex が503を返した語（surge rotating stall、secondary flow endwall turbomachinery、turbomachinery loss mechanisms）は取得できていません。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信の256件は候補から除いています。"
+      },
+      "afterword": "— 編集担当より：翼端のすき間の論文で、「損失の原因は、すき間を抜けた流れが主流と混ざること」と整理されていて、なるほどと思いました。抄録によると、すき間に直接結びつく損失は、よく思われているより小さいそうです。もう1本のエンジン入口の論文では、短いインテークで剥離が遅れるのは「ファンがよく吸い込むから」と説明されがちなのに、論文はスピナの位置が効いていると報告していて、見慣れた説明を確かめ直す大切さを感じました。どちらも今日は抄録しか読めていないので、細かな数値や条件までは確かめられていません。気になる方は原文リンクから確かめてください。"
+    },
+    {
       "date": "2026-12-02",
       "status": "published",
       "headline": "ポンプの羽根車と静翼のすき間を広げると、静翼の圧力の揺れが約半分になる定番（全文）と、燃焼ガスの熱い筋を入口のどこに合わせるかで高圧タービンの熱負荷が変わる最新（抄録ベース）",

@@ -152,6 +152,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "損失機構",
     color: "#1a5e54",
     terms: [
+      "拡散係数 (diffusion factor)",
+      "ソリディティ (solidity)",
       "横方向渦度 (crosswise vorticity)",
       "ウェイクねじれ (wake torsion)",
       "ウェイク膨張 (wake dilation)",
@@ -241,6 +243,10 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ要素・装置",
     color: "#4a6fa5",
     terms: [
+      "インテーク (intake)",
+      "インテーク前縁（リップ）",
+      "スピナ (spinner)",
+      "横風 (crosswind)",
       "全圧比 (total pressure ratio)",
       "逆流層 (reverse-flow layer)",
       "ベンチュリ管 (Venturi tube)",
@@ -1666,6 +1672,12 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "高温ストリーク (hot streak)", to: "熱伝達", label: "翼の熱負荷の偏りを生む" },
   { from: "二次流れ", to: "高温ストリーク (hot streak)", label: "高温流体の再配分を左右する" },
   { from: "位相シフト周期境界条件 (phase-shifted periodic boundary condition)", to: "ロータ・ステータ干渉", label: "翼枚数が違う段の非定常を1通路で扱う" },
+
+  // --- 2026-12-03 配信（Storer & Cumpsty 1994 / Chennuru ら 2025） ---
+  { from: "混合損失", to: "翼端漏れ流れ (tip leakage flow)", label: "漏れ流れによる損失の主な機構（Storer & Cumpsty の抄録）" },
+  { from: "チップクリアランス (tip clearance, TC)", to: "翼端漏れ流れ (tip leakage flow)", label: "すき間が漏れ流れを通す" },
+  { from: "横風 (crosswind)", to: "吸気歪み (inlet distortion)", label: "地上運転でインテーク内の剥離を介して歪みを生む" },
+  { from: "スピナ (spinner)", to: "インテーク前縁（リップ）", label: "ハイライトに近づくとリップ近傍の流れが半径方向に再配分される" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
