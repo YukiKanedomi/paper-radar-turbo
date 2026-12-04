@@ -22,6 +22,9 @@ export const CATEGORIES: GraphCategory[] = [
     label: "不安定現象",
     color: "#b4451f",
     terms: [
+      "失速前の擾乱 (prestall perturbations)",
+      "失速流量 (stalling mass flow)",
+      "弱減衰モード (lightly damped mode)",
       "部分スパン回転失速 (part-span rotating stall)",
       "セル数 (cell count)",
       "臨界キャビテーション点 (critical cavitation point)",
@@ -152,6 +155,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "損失機構",
     color: "#1a5e54",
     terms: [
+      "壁面損失 (wall loss)",
       "拡散係数 (diffusion factor)",
       "ソリディティ (solidity)",
       "横方向渦度 (crosswise vorticity)",
@@ -243,6 +247,10 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ要素・装置",
     color: "#4a6fa5",
     terms: [
+      "軸流ポンプ (axial-flow pump)",
+      "羽根枚数 (blade number)",
+      "翼列密度 (cascade density)",
+      "非定常軸力 (unsteady axial force)",
       "インテーク (intake)",
       "インテーク前縁（リップ）",
       "スピナ (spinner)",
@@ -493,6 +501,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ制御・剥離",
     color: "#b9763a",
     terms: [
+      "頑健制御 (robust control)",
       "リブレット (riblet)",
       "アクティブ制御ケーシングトリートメント (ACCT)",
       "噴射圧力 (injection pressure)",
@@ -765,6 +774,13 @@ export const CATEGORIES: GraphCategory[] = [
 ];
 
 export const CURATED_EDGES: CuratedEdge[] = [
+  { from: "失速前の擾乱 (prestall perturbations)", to: "回転失速", label: "成長して発達" },
+  { from: "失速前の擾乱 (prestall perturbations)", to: "サージ", label: "成長して発達" },
+  { from: "弱減衰モード (lightly damped mode)", to: "失速前の擾乱 (prestall perturbations)", label: "成長しうる" },
+  { from: "頑健制御 (robust control)", to: "能動制御 (active control)", label: "手法の一つ" },
+  { from: "能動制御 (active control)", to: "失速流量 (stalling mass flow)", label: "低減をねらう" },
+  { from: "壁面損失 (wall loss)", to: "エントロピー生成", label: "損失" },
+  { from: "羽根枚数 (blade number)", to: "翼列密度 (cascade density)", label: "増やすと高まる" },
   { from: "サージ", to: "回転失速", label: "両不安定" },
   { from: "B パラメータ", to: "サージ", label: "支配" },
   { from: "B パラメータ", to: "回転失速", label: "支配" },

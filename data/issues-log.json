@@ -11091,6 +11091,70 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信258件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今日は出せませんでしたが、読んで『なるほど』と思ったことがあります。遠心圧縮機の予備設計の論文で、入口のマッハ数や羽根の角度は設計の選び方で調整できるのに、出口が湿るかどうかは、計算の最初に出口の状態を決めてしまうので、羽根車の寸法を変えても動かない、と整理していたところです。ただ著者自身が、これは計算の枠の中の話で、実機でそうだという証明ではない、と何度も断っていました。点検で止まったのも、まさにその『枠の中の話』という断りを、私が要約のひと節で落としていた点で、言葉の限定の大事さを改めて思いました。"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "published",
+      "headline": "圧縮機の回転失速とサージを空気噴射で抑えた定番（抄録・1998年）と、循環水路の軸流ポンプで羽根枚数を変えて内部の流れを比べた最新（抄録・2026年）",
+      "intro": "今日は『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』『shock boundary layer interaction compressor』『wake mixing unsteady turbomachinery』『boundary layer transition turbine blade』（最新枠）と、『diffuser stall pressure recovery』『cavitation pump impeller』『rotor stator interaction unsteady』『centrifugal compressor aerodynamics』『axial compressor aerodynamics』『turbine aerodynamics』『surge rotating stall』『rotating stall inception spike』（定番枠）で探しました。定番枠は、遷音速の単段軸流圧縮機の回転失速とサージを、壁面の圧力を測って空気噴射でフィードバック制御した1998年の論文（Weigl ら）を選びました。最新枠は、循環水路の軸流ポンプで羽根枚数（5・7・8枚）を変えて内部の流れを比べた2026年の論文（Zhang ら）を選びました。どちらも本文を読めておらず、抄録の範囲だけで書いた「抄録ベース」の号です（2件とも oa:false）。",
+      "picked": [
+        {
+          "id": "doi:10.1115/1.2841772",
+          "title": "遷音速単段軸流圧縮機における回転失速とサージの能動的な安定化（Weigl ら, 1998・抄録ベース）",
+          "why": "上流壁面の静圧を測り、環状に並べた12個の空気噴射器へフィードバックして、失速流量を翼端相対マッハ数1.0で11%、1.5で3.5%下げた定番。流れの不安定を制御で抑えるという流体主役の内容で、設計回転数では低速機と違う難しさがあった点も抄録に書かれている。"
+        },
+        {
+          "id": "doi:10.3390/jmse14232321",
+          "title": "循環水路の軸流ポンプの内部流れに及ぼす羽根枚数の影響（Zhang ら, 2026・抄録ベース）",
+          "why": "羽根枚数5・7・8枚で、翼端漏れ渦、非定常軸力、圧力脈動、動力損失の内訳を比べた最新。流れの現象が中心で、3つの中では7枚が総合最良という結論が抄録に明記されている。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "見送った候補",
+          "note": "最新枠の「偏心によるすき間の周方向ばらつきがある遷音速圧縮機」（Huang ら 2026）、同じく「傾斜リブ付き翼端キャビティ」（Wang ら 2026）、定番枠の「Rotating Stall and Surge」（Stenning 1980）は、いったん書きましたが、忠実性チェックを2ラウンド通しても med 指摘が残ったため保留にしました（偏心の論文は図の描き方と用語の帰属、Stenning は用語の帰属、傾斜リブの論文は低減率の比較相手の書き分け）。内容が誤りというより、書き方の精度を詰めきれなかった形です。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは6体（上限どおり）でした。Weigl 論文は2回目に low のみ（ok）、Zhang 論文は1回目に med 1件（用語の評価基準を抄録以上に書いていた点）が出て修正し、2回目は low 3件のみ（ok）でした。low 指摘は指摘どおり修正しています（Weigl 論文は low 約10件・図の線の交差も修正、Zhang 論文は low 5件を修正）。どちらも本文は読めていないので抄録ベースとしています。被引用数は、出典間でばらつく（Weigl 論文）または新しすぎる（Zhang 論文）ため出していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade"
+            ],
+            "hits": 24,
+            "note": "最新枠は24件（OA 18／抄録 6）。arXiv の新着はターボ機械と関係の薄い流体の論文が多く、OpenAlex 新着の圧縮機・ポンプ・タービンの論文から選びました。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 2ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady",
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics",
+              "surge rotating stall",
+              "rotating stall inception spike"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 3／抄録 11）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信258件は候補から除いています。"
+      },
+      "afterword": "— 編集担当より：圧縮機の制御の論文で、「なるほど」と思った点があります。翼先端の相対マッハ数が1.0のときは、低速の圧縮機で分かっていた方法と似た制御で足りたのに、設計回転数（1.5）では不安定の始まり方が変わり、動的でモデルに基づく制御器まで必要になった、と抄録にありました。速さが変わると、同じ「失速」でも相手が変わるのだと感じました。ポンプの論文の方は、羽根を増やすと仕事をする力は上がるけれど、羽根どうしの干渉や軸方向の力の揺れも増える、という釣り合いの話で、7枚が3つの中で一番よかったそうです。どちらも本文は読めていないので、抄録の範囲で受け取った感想です。"
     }
   ]
 }
