@@ -11155,6 +11155,70 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信258件は候補から除いています。"
       },
       "afterword": "— 編集担当より：圧縮機の制御の論文で、「なるほど」と思った点があります。翼先端の相対マッハ数が1.0のときは、低速の圧縮機で分かっていた方法と似た制御で足りたのに、設計回転数（1.5）では不安定の始まり方が変わり、動的でモデルに基づく制御器まで必要になった、と抄録にありました。速さが変わると、同じ「失速」でも相手が変わるのだと感じました。ポンプの論文の方は、羽根を増やすと仕事をする力は上がるけれど、羽根どうしの干渉や軸方向の力の揺れも増える、という釣り合いの話で、7枚が3つの中で一番よかったそうです。どちらも本文は読めていないので、抄録の範囲で受け取った感想です。"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "published",
+      "headline": "翼先端の漏れ流れを「吐出係数」でとらえた定番（抄録・1982年）と、遷音速の翼列でフラッタを調べた最新（抄録・2026年）",
+      "intro": "今日は『corner separation compressor』『blade flutter aeroelasticity』『supercritical CO2 turbomachinery』『wind turbine wake aerodynamics』『film cooling turbine heat transfer』『inlet distortion fan aerodynamics』（最新枠）と、『secondary flow endwall turbomachinery』『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』『shock boundary layer interaction compressor』『wake mixing unsteady turbomachinery』『boundary layer transition turbine blade』『corner separation compressor』（定番枠）で探しました。定番枠は、タービン回転翼の先端漏れ流れを水流試験で調べ、簡単な漏れモデルを提案した1982年の論文（Booth ら）を選びました。最新枠は、遷音速の翼列で隣の翼を揺らしてフラッタを調べた2026年の論文（Ragupathy ら）を選びました。どちらも本文は読めておらず、抄録の範囲だけで書いた「抄録ベース」の号です（2件とも oa:false）。",
+      "picked": [
+        {
+          "id": "doi:10.1115/1.3227244",
+          "title": "回転翼の先端漏れ 第1部：基本となる方法論（Booth ら, 1982・抄録ベース）",
+          "why": "3つの水流試験装置で漏れ量を測り、先端漏れ流れがおもに非粘性的であることと、法線方向を吐出係数で表す簡単なモデルを示した定番。損失の源である漏れ流れを正面から扱う流体主役の内容。"
+        },
+        {
+          "id": "doi:10.2514/1.b40584",
+          "title": "遷音速条件で振動する翼列の翼の空力応答の実験的研究（Ragupathy ら, 2026・抄録ベース）",
+          "why": "通路衝撃波や剥離と翼の振動の絡みを、位相・入射角・周波数を変えた実験で調べた最新。衝撃波や剥離といった流れの現象が中心で、抄録に結論が具体的に書かれている。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "見送った候補",
+          "note": "最新枠の圧縮機コーナー剥離のエンドウォール形状（Liu ら 2026）と、圧縮機の失速発生前の境界層の乱れ（Liang ら 2026）は、内容が合っていましたが、抄録を確かめられませんでした（OpenAlex・Crossref・Semantic Scholar に抄録が無く、SSRN と ScienceDirect は自動取得を拒否）。確かめられない物は載せない方針なので見送りました。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは3体でした。1回目に med が Ragupathy 論文で3件（抄録の「〜しうる」を言い切りにした点、要約者の対比を抄録の記述のように書いた点）、Booth 論文で1件（漏れモデルの説明が単純すぎた点）出たので修正し、2回目は2本とも low のみ（ok）でした。low 指摘は、言い回し・限定語・表記の点を中心に指摘どおり修正しています（水テーブル翼列の説明の補足など、内容が変わらない一部は据え置き）。被引用数は、Ragupathy 論文は新しすぎるため出さず、Booth 論文は OpenAlex 185／Semantic Scholar 189 でほぼ一致したため概数として出しています。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics"
+            ],
+            "hits": 13,
+            "note": "最新枠は13件（OA 8／抄録 5）。圧縮機に関わる OpenAlex 新着のうち、抄録を確かめられたのは翼列フラッタの Ragupathy 論文でした（ほかは抄録が取れず見送り）。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 3ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 1／抄録 13）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信260件は候補から除いています。"
+      },
+      "afterword": "— 編集担当より：先端漏れの論文で「なるほど」と思ったのは、1982年の抄録に、先端の損失は当時、すき間の公差を小さく保つことで抑えていた、とあることです。そこから、漏れを予測して翼先端の処理で減らす方向を示そうとした論文だと知って、問題の見方が変わる瞬間を読んでいる気分になりました。フラッタの論文の方は、翼を揺らす速さより、隣の翼との揺れのずれのほうが効きうる、という点が意外でした。どちらも本文は読めていないので、抄録の範囲で受け取った感想です。"
     }
   ]
 }

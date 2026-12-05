@@ -106,6 +106,8 @@ export const CATEGORIES: GraphCategory[] = [
       "空力弾性不安定",
       "失速誘起振動",
       "古典的フラッタ",
+      "チョークフラッタ (choke flutter)",
+      "失速フラッタ (stall flutter)",
       "非定常空気力学 (unsteady aerodynamics)",
       "プレナム質量バランス法",
       "圧力脈動 (pressure pulsation)",
@@ -180,6 +182,8 @@ export const CATEGORIES: GraphCategory[] = [
       "境界層散逸損失 (boundary-layer dissipation loss)",
       "流れ方向渦度 (streamwise vorticity)",
       "翼端漏れ",
+      "吐出係数 (discharge coefficient)",
+      "翼端処理 (tip treatment)",
       "境界層",
       "翼端漏れ渦",
       "鏡像渦 (image vortex)",
@@ -1694,6 +1698,12 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "チップクリアランス (tip clearance, TC)", to: "翼端漏れ流れ (tip leakage flow)", label: "すき間が漏れ流れを通す" },
   { from: "横風 (crosswind)", to: "吸気歪み (inlet distortion)", label: "地上運転でインテーク内の剥離を介して歪みを生む" },
   { from: "スピナ (spinner)", to: "インテーク前縁（リップ）", label: "ハイライトに近づくとリップ近傍の流れが半径方向に再配分される" },
+  // --- 遷音速翼列のフラッタ実験（Ragupathy 2026）／回転翼の先端漏れ（Booth 1982） ---
+  { from: "空力弾性不安定", to: "チョークフラッタ (choke flutter)", label: "一型" },
+  { from: "空力弾性不安定", to: "失速フラッタ (stall flutter)", label: "一型" },
+  { from: "翼間位相角 (inter-blade phase angle, IBPA)", to: "空力弾性不安定", label: "安定性を左右しうる" },
+  { from: "吐出係数 (discharge coefficient)", to: "翼端漏れ", label: "漏れ量を表す" },
+  { from: "翼端処理 (tip treatment)", to: "翼端漏れ", label: "漏れを減らすねらい" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
