@@ -23,6 +23,7 @@ export const CATEGORIES: GraphCategory[] = [
     color: "#b4451f",
     terms: [
       "失速前の擾乱 (prestall perturbations)",
+      "ヘッド曲線のサドル形不安定",
       "失速流量 (stalling mass flow)",
       "弱減衰モード (lightly damped mode)",
       "部分スパン回転失速 (part-span rotating stall)",
@@ -252,6 +253,10 @@ export const CATEGORIES: GraphCategory[] = [
     color: "#4a6fa5",
     terms: [
       "軸流ポンプ (axial-flow pump)",
+      "比速度（specific speed）",
+      "ファン圧力比 (fan pressure ratio, FPR)",
+      "ナセル",
+      "インレット (inlet)",
       "羽根枚数 (blade number)",
       "翼列密度 (cascade density)",
       "非定常軸力 (unsteady axial force)",
@@ -373,6 +378,7 @@ export const CATEGORIES: GraphCategory[] = [
     color: "#7a6a9b",
     terms: [
       "混合距離モデル (mixing length model)",
+      "多目的最適化",
       "標準k-εモデル (standard k-ε model)",
       "ガラーキン法 (Galerkin method)",
       "点粒子DNS (PP-DNS)",
@@ -470,6 +476,8 @@ export const CATEGORIES: GraphCategory[] = [
     color: "#8a6d3b",
     terms: [
       "ミーンライン解析 (meanline analysis)",
+      "オフデザイン運転 (off-design operation)",
+      "推進効率",
       "ポテンシャル理論 (potential theory)",
       "システム回転 (system rotation)",
       "S1流れ面（第一種）",
@@ -1704,6 +1712,13 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "翼間位相角 (inter-blade phase angle, IBPA)", to: "空力弾性不安定", label: "安定性を左右しうる" },
   { from: "吐出係数 (discharge coefficient)", to: "翼端漏れ", label: "漏れ量を表す" },
   { from: "翼端処理 (tip treatment)", to: "翼端漏れ", label: "漏れを減らすねらい" },
+  // --- ポンプの部分負荷不安定（Shen 2026）／短いナセル（Peters 2014） ---
+  { from: "ヘッド曲線のサドル形不安定", to: "ハンプ特性 (hump characteristic)", label: "近い現象" },
+  { from: "逆流（backflow）", to: "ヘッド曲線のサドル形不安定", label: "この論文では原因と同定" },
+  { from: "逆流（backflow）", to: "NPSH（有効吸込みヘッド）", label: "この論文ではピークの原因と同定" },
+  { from: "ナセル", to: "インレット (inlet)", label: "一部" },
+  { from: "ファン圧力比 (fan pressure ratio, FPR)", to: "ナセル", label: "下げるとファンが大きくなり短縮が求められる" },
+  { from: "インレット (inlet)", to: "チョーク (choking)", label: "短いと動翼が局所的に近づく" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();

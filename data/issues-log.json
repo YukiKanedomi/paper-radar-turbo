@@ -11219,6 +11219,70 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信260件は候補から除いています。"
       },
       "afterword": "— 編集担当より：先端漏れの論文で「なるほど」と思ったのは、1982年の抄録に、先端の損失は当時、すき間の公差を小さく保つことで抑えていた、とあることです。そこから、漏れを予測して翼先端の処理で減らす方向を示そうとした論文だと知って、問題の見方が変わる瞬間を読んでいる気分になりました。フラッタの論文の方は、翼を揺らす速さより、隣の翼との揺れのずれのほうが効きうる、という点が意外でした。どちらも本文は読めていないので、抄録の範囲で受け取った感想です。"
+    },
+    {
+      "date": "2026-12-07",
+      "status": "published",
+      "headline": "遠心ポンプの部分負荷の不安定を「羽根間出口の逆流」でとらえた最新（2026年）と、短いナセルとファン面の流れの定番（2014年）",
+      "intro": "今日は『diffuser stall pressure recovery』『cavitation pump impeller』『rotor stator interaction unsteady』『centrifugal compressor aerodynamics』『axial compressor aerodynamics』『turbine aerodynamics』（最新枠）と、『blade flutter aeroelasticity』『supercritical CO2 turbomachinery』『wind turbine wake aerodynamics』『film cooling turbine heat transfer』『inlet distortion fan aerodynamics』『diffuser stall pressure recovery』『cavitation pump impeller』『rotor stator interaction unsteady』（定番枠・被引用順1ページ目）で探しました。最新枠は、高比速度の遠心ポンプで、流量が少ないときのヘッド曲線の不安定とNPSHのピークが、羽根の間の出口の逆流でつながると示した2026年の論文（Shen ら）を選びました。定番枠は、ファン圧力比を下げたエンジンで、ナセルのインレットを短くするとファン面の流れが速くなり、効率が落ちる、という2014年の論文（Peters ら）です。どちらも本文は読めておらず、抄録の範囲だけで書いた「抄録ベース」の号です（2件とも oa:false）。",
+      "picked": [
+        {
+          "id": "doi:10.1038/s41598-026-82997-3",
+          "title": "羽根角の多目的最適化が、高比速度の遠心ポンプの低流量での不安定と異常なNPSHピークをやわらげる（Shen ら, 2026・抄録ベース）",
+          "why": "ヘッド曲線の不安定とNPSHのピークという2つの現象を、羽根間出口の逆流という流れの機構でつなぐ流体主役の内容。抄録に数値が具体的に書かれている。"
+        },
+        {
+          "id": "doi:10.1115/1.4028235",
+          "title": "低ファン圧力比の推進器のための、極めて短いナセル（Peters ら, 2014・抄録ベース）",
+          "why": "短いインレットがファン面の軸方向マッハ数を押し上げ、動翼が局所的にチョーク近傍になる、という流れの現象が主題の定番。得と損の境目（L/D 0.25付近）が抄録に具体的に書かれている。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "見送った候補",
+          "note": "最新枠のジェットエンジン用の軸流ディフューザ（入口条件の影響・Li ら 2026）は、候補の一覧に抄録が無く、今回は確かめられなかったので見送りました。定番枠の翼列のコロクロニック周期性の計算（Gerolymos ら 2002）は数値手法が中心だったため、タービン翼冷却のレビュー（Han 2004）は、今回は選びませんでした。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは3体でした。1回目に med が Shen 論文で7件（抄録に無い略語・「羽根車の」という範囲の決めつけ・NPSHの定義の向きなど）、Peters 論文で4件（推奨範囲の根拠の言い換え・推進効率の定義・図キャプションの断定の強さなど）出たので修正しました。2回目は Peters 論文が low のみ（ok）、Shen 論文は用語の見出しに出典に無い略語（BLD）が残る med が1件だけだったため、その用語を削除しました。low 指摘（限定語の補足・表記の統一など）は指摘どおり修正しています。被引用数は、確かめた二次情報が無いため2本とも出していません。また、Peters 論文の無料の写し（MIT）は同じ著者の博士論文で本論文そのものではないため、全文は読めていません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady",
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics"
+            ],
+            "hits": 15,
+            "note": "最新枠は15件（OA 11／抄録 4）。ポンプ・圧縮機・風車・流体力学一般が混ざり、流体主役で内容を抄録まで確かめられたのが Shen 論文でした。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 1ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics",
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 4／抄録 10）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。既配信262件は除外済みです。"
+      },
+      "afterword": "— 編集担当より\n専門家ではないのですが、今日は「同じ流量で2つの不具合が重なる」ところが面白いと思いました。ポンプの論文は、ヘッドの曲線がくぼむことと、吸込みで必要な圧力が跳ね上がることが、羽根の間の出口の逆流という同じ原因でつながる、という見方です。入口の渦のせいだと考えがちなところを、抄録は出口の逆流が主因だと言っています。もう一つのナセルの論文では、短くすれば軽くなって得、とは単純にいかず、L/Dが0.25より小さいと損のほうが大きくなる、という境目が示されていました。どちらも、一つを良くすると別の所にしわ寄せが出る話で、設計の難しさが少し見えた気がします。どちらも抄録だけを読んだ感想です。"
     }
   ]
 }
