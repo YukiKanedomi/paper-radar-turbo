@@ -59,6 +59,8 @@ export const CATEGORIES: GraphCategory[] = [
       "逆流（backflow）",
       "ブロッケージ (blockage)",
       "失速開始 (stall inception)",
+      "安定余裕 (stability margin)",
+      "マイルド失速 (mild stall)",
       "擾乱の成長率 (growth rate)",
       "先端すき間渦の前縁越え",
       "渦運動学（vortex kinematics）",
@@ -194,6 +196,8 @@ export const CATEGORIES: GraphCategory[] = [
       "乱流生成",
       "平均流の粘性散逸",
       "翼端漏れ流れ (tip leakage flow)",
+      "翼端すき間の周方向不均一 (circumferential tip-clearance non-uniformity)",
+      "ロータ偏心 (rotor eccentricity)",
       "先端すき間流れ（tip clearance flow）",
       "チップクリアランス (tip clearance, TC)",
       "壁面せん断層 (wall-bounded shear layer)",
@@ -377,6 +381,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "数値解析・手法",
     color: "#7a6a9b",
     terms: [
+      "L9直交表 (L9 orthogonal array)",
+      "ケーシング壁面圧力計測 (casing wall pressure measurement)",
       "混合距離モデル (mixing length model)",
       "多目的最適化",
       "標準k-εモデル (standard k-ε model)",
@@ -1719,6 +1725,12 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "ナセル", to: "インレット (inlet)", label: "一部" },
   { from: "ファン圧力比 (fan pressure ratio, FPR)", to: "ナセル", label: "下げるとファンが大きくなり短縮が求められる" },
   { from: "インレット (inlet)", to: "チョーク (choking)", label: "短いと動翼が局所的に近づく" },
+  // --- 偏心すき間（Huang 2026）／スパイク型失速開始（Yamada 2012） ---
+  { from: "ロータ偏心 (rotor eccentricity)", to: "翼端すき間の周方向不均一 (circumferential tip-clearance non-uniformity)", label: "原因" },
+  { from: "翼端すき間の周方向不均一 (circumferential tip-clearance non-uniformity)", to: "翼端漏れ流れ (tip leakage flow)", label: "漏れの強さが周方向で変わる" },
+  { from: "前縁剥離 (leading-edge separation)", to: "トルネード型渦", label: "発達して形成" },
+  { from: "トルネード型渦", to: "失速セル", label: "先行研究では各セルがこの渦" },
+  { from: "スパイク型回転失速", to: "マイルド失速 (mild stall)", label: "この圧縮機では後に続く" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();

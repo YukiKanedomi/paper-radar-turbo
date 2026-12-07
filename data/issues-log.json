@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "date": "2026-12-08",
+      "status": "published",
+      "headline": "ロータの偏心で翼端のすき間が一周のなかで不均一になると、いちばん流れが悪くなるのは最大すき間の羽根ではない最新（抄録ベース）と、スパイク型の失速が前縁剥離から育つ渦で始まる定番（抄録ベース）",
+      "intro": "今日は『surge rotating stall』『rotating stall inception spike』『secondary flow endwall turbomachinery』『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』（最新枠）と、『centrifugal compressor aerodynamics』『axial compressor aerodynamics』『turbine aerodynamics』『surge rotating stall』『rotating stall inception spike』『secondary flow endwall turbomachinery』『tip leakage vortex loss』『tip clearance flow loss』（定番枠・被引用順2ページ目）で探しました。最新枠は、偏心で周方向に不均一になった翼端すき間が遷音速圧縮機に及ぼす影響を調べた2026年の論文（Huang ら）を、定番枠は、スパイク型の失速開始の流れの仕組みを実験とDESで説明した2012年の論文（Yamada ら）を選びました。どちらも流れの現象が主役です。出版社のページや公開先（SSRN）から本文を取得できなかったため、今日は2本とも抄録の範囲だけで書いた「抄録ベース」の号です。",
+      "picked": [
+        {
+          "id": "doi:10.1177/09544100261513811",
+          "title": "偏心で生じる周方向に不均一な翼端すき間をもつ遷音速圧縮機の、流れの機構と安定余裕の感度（Huang ら, 2026・抄録ベース）",
+          "why": "すき間の大きさ c と不均一さ γ のどちらが効くかを、全周の非定常RANSと実験計画で整理した論文。支配的なのは c で、閉塞・損失のピークは最大すき間の羽根ではなく、最大と最小の間の通路に出る、と抄録は述べる。本文は読めていないので、抄録の範囲だけで書き、概念図1枚を添えた。"
+        },
+        {
+          "id": "doi:10.1115/1.4007570",
+          "title": "軸流圧縮機ロータにおけるスパイク型失速開始の流れの特徴の説明（Yamada ら, 2012・抄録ベース）",
+          "why": "スパイクの直後に前縁付近の低圧領域が動き出し、その背後に前縁剥離から育つトルネード型の渦がある、と実験とDESで示した定番。本文は読めていないので、抄録の範囲だけで書き、概念図1枚を添えた。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "今日は2本とも抄録ベース",
+          "note": "最新枠は、境界層の乱れから失速開始を調べた論文（Liang ら 2026）も OA（プレプリント）でしたが、抄録が取得できず見送りました。今回選んだ最新枠の論文も、プレプリントの本文（SSRN）は取得できませんでした（403）。出版社の抄録は取れたので、抄録ベースで載せています。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠では、遠心圧縮機のプレナムによるサージの論文や、失速警報の機械学習の論文もありましたが、流れの物理が主役の論文を優先しました。定番枠では、翼端すき間や回転失速の古典（Stenning 1980 ほか）も候補でしたが、抄録まで確認できて機構がはっきり書かれていたものを選びました。風車の論文は流れの現象が主役ではないので選びませんでした。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは1体（2論文まとめて）でした。指摘は high 1件（Huang ら論文の著者が7名中5名で打ち切られていた）、med 3件（実験計画の使い道の言い過ぎ、用語の一般知識の印の抜け など）、low 6件（言い回しの調整）で、すべて修正しました。再検証はしていません（med/high の修正後の再確認はせず、指摘どおりに直しました）。被引用数は、単一の出典でしか確認できないため出していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms"
+            ],
+            "hits": 24,
+            "note": "最新枠は24件（OA 18／抄録 6）。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 2ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics",
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 1／抄録 13）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信の264件は候補から除いています。候補の抄録が空のものは、OpenAlex と Crossref から取り直して確かめました。"
+      },
+      "afterword": "— 編集担当より：偏心した圧縮機の論文で、「いちばん流れが悪くなるのは、すき間が最大の羽根ではなく、最大と最小の間の通路」と書かれていて、なるほどと思いました。抄録によると、漏れ流れが周方向に進むうちに強まっていくためだそうで、場所と結果がずれることがあるのだと感じました。もう1本のスパイク型失速の論文では、失速の「始まり」が、竜巻のような小さな渦が隣の翼に届くところから、というのが印象に残りました。どちらも今日は抄録しか読めていないので、細かな数値や条件までは確かめられていません。気になる方は原文リンクから確かめてください。"
+    },
+    {
       "date": "2026-12-03",
       "status": "published",
       "headline": "翼端のすき間から漏れる流れの損失の正体は「向きの違う流れの混合」という定番（抄録ベース）と、横風でエンジン入口の中が剥がれる流量を決めるのは意外にもスピナの位置という最新（抄録ベース）",
