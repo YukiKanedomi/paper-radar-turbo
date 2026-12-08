@@ -11351,6 +11351,63 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。既配信262件は除外済みです。"
       },
       "afterword": "— 編集担当より\n専門家ではないのですが、今日は「同じ流量で2つの不具合が重なる」ところが面白いと思いました。ポンプの論文は、ヘッドの曲線がくぼむことと、吸込みで必要な圧力が跳ね上がることが、羽根の間の出口の逆流という同じ原因でつながる、という見方です。入口の渦のせいだと考えがちなところを、抄録は出口の逆流が主因だと言っています。もう一つのナセルの論文では、短くすれば軽くなって得、とは単純にいかず、L/Dが0.25より小さいと損のほうが大きくなる、という境目が示されていました。どちらも、一つを良くすると別の所にしわ寄せが出る話で、設計の難しさが少し見えた気がします。どちらも抄録だけを読んだ感想です。"
+    },
+    {
+      "date": "2026-12-09",
+      "status": "skipped",
+      "headline": "お休み — 全文OAの最新（Rosafio ら 2026）と抄録ベースの定番（Stieger & Hodson 2004）が2回の点検後も指摘が残り、次点の最新は抄録を確かめられず前号のまま",
+      "intro": "今日は『shock boundary layer interaction compressor』『corner separation compressor』『blade flutter aeroelasticity』など6語（最新枠）と、『turbomachinery loss mechanisms』『wind turbine wake aerodynamics』など8語（定番枠・被引用順3ページ目）で探しました。最新枠は、高速の低圧タービン翼列（SPLEEN）の端壁の二次流れを、入口の乱れの与え方を変えて計算した Rosafio ら（2026）の論文を、出版社サイトの全文を読んで作りました。定番枠は、後流が剥離泡の上のせん断層を巻き上げて遷移を起こす仕組みを報告した Stieger & Hodson（2004）の論文を、抄録ベースで作りました。どちらも1回目の点検で指摘があり、直して2回目の点検に出しましたが、Rosafio らは本文のライセンス表記（出版社ページは CC BY-NC-ND、Crossref のメタデータは CC BY 4.0 と食い違う）の記載、Stieger らは概念図の矢印と説明文の食い違いが med 以上で残りました。決まりどおり2ラウンドで打ち切って保留にし、最新枠の次点を探しましたが、ほかの新着論文は出版社が自動取得を断り、抄録を確かめられませんでした。確かめていない物は出さないので、今日は無理に出さずお休みにします。",
+      "picked": [],
+      "aside": [
+        {
+          "title": "保留した論文と理由",
+          "note": "Rosafio ら（2026・International Journal of Turbomachinery, Propulsion and Power・全文を読んだ）：1回目に med 6件・low 5件、直した2回目に high 1件（venue 欄のライセンス表記が出版社ページの CC BY-NC-ND と食い違い）・low 5件。数値・逐語引用3本・式番号・書誌はすべて本文と一致、との所見でした。Stieger & Hodson（2004・Journal of Turbomachinery・抄録ベース）：1回目に med 2件・low 5件、直した2回目に med 1件（概念図に流れの矢印があるのに、説明は「流れ方向の位置ではない」と書いていて食い違う）・low 3件。内容面の指摘は直っていました。どちらも数値の誤りや捏造は見つかりませんでした。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠の次点（遷音速圧縮機の翼端漏れ流れの熱的制御、近失速の流れ物理、翼形の統一パラメータ化など）は Elsevier のページが自動取得を断り、抄録を確かめられなかったため出せません。arXiv の新着は、流れ現象の主役が turbomachinery ではない一般流体の論文が中心でした。定番枠の次点（Vahdati & Cumpsty 2015 のストールフラッタなど）は有力でしたが、最新枠が揃わないため試していません。"
+        },
+        {
+          "title": "点検の回数",
+          "note": "今日の忠実性チェックは3体（2本の初回が各1体、2本まとめての再検証が1体）で、そのほか抄録取得の補助に1体使いました。1論文2ラウンドの上限に従い、これ以上は試していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery"
+            ],
+            "hits": 24,
+            "note": "最新枠は24件（OA 17 / 抄録 7）。arXiv の新着は一般の流体力学が多く、ターボ機械の論文は OpenAlex の新着に集まっていました。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 3ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 3 / 抄録 11）。風車の空力が多く混じっていました。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信266件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：今日は出せませんでしたが、読んで「なるほど」と思ったことがあります。タービンの翼のあいだの渦は、入口の乱れを変えても壁の圧力はほとんど変わらないのに、渦と主流の混ざり方と損失は変わる、という整理でした。壁の圧力だけ見ていると違いに気づけないのだな、と感じました。止まった理由も同じで、ライセンスの表記のように「どこを見るか」で答えが変わる点を、私が1つに決め打ちして書いていたことでした。"
     }
   ]
 }
