@@ -177,6 +177,8 @@ export const CATEGORIES: GraphCategory[] = [
       "性能劣化 (performance deterioration)",
       "エントロピー損失係数",
       "全圧損失係数",
+      "静圧回復",
+      "軸流ディフューザ",
       "翼型損失",
       "D因子 (D-factor)",
       "混合損失",
@@ -537,6 +539,9 @@ export const CATEGORIES: GraphCategory[] = [
       "吹き込み位置 (injection location)",
       "バッフル板",
       "自己再循環",
+      "エンドウォール失速 (wall stall)",
+      "ブレード失速 (blade stall)",
+      "離散翼端噴射 (discrete tip injection)",
       "前縁剥離 (leading-edge separation)",
       "3次元境界層剥離",
       "運動量係数 Cμ",
@@ -1731,6 +1736,12 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "前縁剥離 (leading-edge separation)", to: "トルネード型渦", label: "発達して形成" },
   { from: "トルネード型渦", to: "失速セル", label: "先行研究では各セルがこの渦" },
   { from: "スパイク型回転失速", to: "マイルド失速 (mild stall)", label: "この圧縮機では後に続く" },
+  { from: "エンドウォール失速 (wall stall)", to: "ケーシングトリートメント", label: "効く条件" },
+  { from: "ブレード失速 (blade stall)", to: "ケーシングトリートメント", label: "効きにくい" },
+  { from: "離散翼端噴射 (discrete tip injection)", to: "空気噴射 (air injection)", label: "一種" },
+  { from: "離散翼端噴射 (discrete tip injection)", to: "失速余裕", label: "拡大" },
+  { from: "軸流ディフューザ", to: "静圧回復", label: "生む" },
+  { from: "軸流ディフューザ", to: "全圧損失係数", label: "性能を表す" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();

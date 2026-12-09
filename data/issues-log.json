@@ -11408,6 +11408,74 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信266件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今日は出せませんでしたが、読んで「なるほど」と思ったことがあります。タービンの翼のあいだの渦は、入口の乱れを変えても壁の圧力はほとんど変わらないのに、渦と主流の混ざり方と損失は変わる、という整理でした。壁の圧力だけ見ていると違いに気づけないのだな、と感じました。止まった理由も同じで、ライセンスの表記のように「どこを見るか」で答えが変わる点を、私が1つに決め打ちして書いていたことでした。"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "published",
+      "headline": "ケーシングの溝やスロットが失速を遅らせるのは、失速の原因が壁ぎわの流れにあるときだけ、という定番（全文）と、圧縮機の出口の流れを平均してしまうとディフューザの損失が約5倍も違って見える最新（抄録ベース）",
+      "intro": "今日は『wind turbine wake aerodynamics』『film cooling turbine heat transfer』『inlet distortion fan aerodynamics』『diffuser stall pressure recovery』『cavitation pump impeller』『rotor stator interaction unsteady』など6語（最新枠）と、『film cooling turbine heat transfer』『centrifugal compressor aerodynamics』『axial compressor aerodynamics』『turbine aerodynamics』など8語（定番枠・被引用順1ページ目）で探しました。最新枠は、ジェットエンジンの圧縮機の後ろのディフューザが、入口の流れの与え方でどれだけ変わるかを計算した Li ら（2026）の論文で、出版社の全文は読めないため抄録ベースです。定番枠は、NASA の Hathaway（2007）による講義ノートで、パブリックドメインの全文を読んで作りました。この講義ノートは概説なので、数値は引用された他の研究のものとして書いています。今日は全文を読めたのが1件、抄録ベースが1件です。",
+      "picked": [
+        {
+          "id": "doi:10.1007/s11630-026-2285-8",
+          "title": "ジェットエンジンの軸流ディフューザの性能に及ぼす、入口流れ条件の違いの影響",
+          "why": "最新枠で流れ現象が主役の候補のうち、抄録を確かめられたため。圧縮機の出口の流れが周方向に不均一であることが、ディフューザの損失と最適な形をどう変えるかを扱っているため。"
+        },
+        {
+          "id": "openalex:W817785512",
+          "title": "圧縮機の安定性を高める受動的な端壁（ケーシング）処理",
+          "why": "定番枠で、失速・翼端漏れ・ブロッケージという流れ現象が主役で、全文が公開されていたため。昔の試行から近年の機構解明までを一望できる。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "見送った候補",
+          "note": "最新枠のarXiv新着は、天体や一般流体の論文が中心で、ターボ機械ではありませんでした。OpenAlex の新着では、浮体式風車の後流や、フィルム冷却孔の最適化などもありましたが、ターボ機械の流れ現象が主役のものを優先しました。ファンの根元のすき間に関する Aerospace Science and Technology の論文は、抄録を取得できず見送りました。"
+        },
+        {
+          "title": "忠実性チェックでの修正",
+          "note": "Hathaway は1回目に med 3件・low 8件、Li らは med 6件・low 4件の指摘があり、直して2回目に出したところ、どちらも med 以上はなくなりました。2回目に残った low（Hathaway 2件、Li ら5件）も直しています（Hathaway 2件、Li ら5件を修正）。直した主な点は、紹介された研究の年代の当てはめ、可能性を断定に変えた言い方、抄録の数値の比較条件（ハブ側の拡がり角が違うこと）の明記、因果づけの削除、概念図の描き直しです。忠実性チェックは2論文×2ラウンドで4体です。"
+        },
+        {
+          "title": "図について",
+          "note": "Hathaway の講義ノートは第三者の図を含むため、図は転載せず、流れの向きだけを描いた模式図にしました。Li らは抄録ベースなので、概念図（模式）1枚です。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics",
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady"
+            ],
+            "hits": 24,
+            "note": "最新枠は24件（OA 17 / 抄録 7）。arXiv の新着は一般の流体力学や天体が多く、ターボ機械の論文は OpenAlex の新着に集まっていました。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 1ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics",
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady",
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 2 / 抄録 12）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信266件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：「ケースに溝を付けると失速しにくくなる」と聞くと万能の技に思えますが、読んでいて、効くのは失速のきっかけが壁ぎわの流れにあるときだけで、翼そのものの面で剥がれるタイプには、ほとんど効かなかったと知って、なるほどと思いました。うまく効く条件を見きわめることが大事なのだな、と。もう一つ、エンジンの部品は、前の部品が出す流れを「平均」にならして次の部品の設計に渡すことが多いそうです。ディフューザの論文は、それを実際の流れに変えただけで損失の値がずいぶん違って見えた、という計算の報告で、平均にして見えなくなるものがあるのだな、と感じました。"
     }
   ]
 }
