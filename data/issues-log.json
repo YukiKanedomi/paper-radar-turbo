@@ -11476,6 +11476,78 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信266件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：「ケースに溝を付けると失速しにくくなる」と聞くと万能の技に思えますが、読んでいて、効くのは失速のきっかけが壁ぎわの流れにあるときだけで、翼そのものの面で剥がれるタイプには、ほとんど効かなかったと知って、なるほどと思いました。うまく効く条件を見きわめることが大事なのだな、と。もう一つ、エンジンの部品は、前の部品が出す流れを「平均」にならして次の部品の設計に渡すことが多いそうです。ディフューザの論文は、それを実際の流れに変えただけで損失の値がずいぶん違って見えた、という計算の報告で、平均にして見えなくなるものがあるのだな、と感じました。"
+    },
+    {
+      "date": "2026-12-11",
+      "status": "published",
+      "headline": "回転失速をケーシングの振動の周波数で見張る提案（ガスタービン GTE-110・最新・全文）と、失速の直前に通路の衝撃波が単一から二重に変わる計算（定番・抄録ベース）",
+      "intro": "今日は『centrifugal compressor aerodynamics』『axial compressor aerodynamics』『turbine aerodynamics』『surge rotating stall』『rotating stall inception spike』『secondary flow endwall turbomachinery』の6語（最新枠）と、『surge rotating stall』『rotating stall inception spike』『secondary flow endwall turbomachinery』『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』『shock boundary layer interaction compressor』『wake mixing unsteady turbomachinery』の8語（定番枠・被引用順2ページ目）で探しました。最新枠は、ロシアのガスタービン GTE-110 の圧縮機で、サージの手前の回転失速を、ケーシング（外側の殻）の振動の周波数で見張る診断を提案した Zinovieva ら（2026）です。本文はロシア語で、全文のテキストを読んで作りました（図は確認していません）。定番枠は、NASA の圧縮機段 Stage 35 の全周を丸ごと計算して、失速の直前の流れを調べた Chen ら（2008）で、有料論文のため抄録ベースです。今日は全文を読めたのが1件、抄録ベースが1件です。",
+      "picked": [
+        {
+          "id": "doi:10.17588/2072-2672.2026.6.016-023",
+          "title": "ガスタービン GTE-110 の圧縮機が、安定に動ける領域の境界にあるときの運転状態の判定方法",
+          "why": "最新枠で、サージ・回転失速という流れの不安定が主役で、本文（ロシア語）の全文を読めたため。失速の周波数をケーシング振動で見張るという、実際の運転に近い視点が新鮮だったため。"
+        },
+        {
+          "id": "doi:10.1115/1.2812968",
+          "title": "時間を正確に追う（時間精度のある）数値計算による、遷音速軸流圧縮機段の失速直前のふるまい",
+          "why": "定番枠で、失速の始まり・翼端漏れ流れ・衝撃波という流れ現象が主役で、抄録の範囲だけで誠実に紹介できたため。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "保留した候補",
+          "note": "定番枠で最初に作った Miller ら（1961・NASA・遷音速圧縮機の衝撃波損失）は、全文（スキャンの OCR）を読んで作りましたが、忠実性チェックの1回目で med 9件・low 5件、直した2回目でも med 2件（先行報告の結果を要約冒頭でこの論文の結果のように書いた箇所、原文の『probably』の留保を落とした箇所）が残ったため、規則どおり保留にしました。次点として抄録ベースの Chen ら（2008）に切り替えました。Miller らは、まだ配信していないので、また候補に出ることがあります。"
+        },
+        {
+          "title": "忠実性チェックでの修正",
+          "note": "Zinovieva らは1回目に med 4件・low 6件、直した2回目は med なし・low 4件でした。low 4件は直しています（low 4件を修正）。Chen らは1回目に med 6件・low 4件、直した2回目は med なし・low 5件で、そのうち4件を直しました（残り1件は、訳語の解釈でそのままでよいとの判定）。主に直したのは、先行研究や計算の結果の出所の明記、『失速のもとになる』のような因果の言い過ぎ、原文が崩れていた箇所への『意味は確実ではない』の添え書き、概念図の描き直しです。忠実性チェックは、Miller らが2体、Zinovieva らが2体、Chen らが2体のうち、Miller らと Zinovieva らの2回目を1体にまとめたので、合計5体です。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠のほかの候補は、遠心圧縮機の RANS の不確かさの見積もり（手法が主役）、機械学習で製造ばらつきを扱う軸流圧縮機の論文（機械学習が主役）、風車やシュリーレンの論文（ターボ機械ではない）などで、流れ現象が主役のものを優先しました。"
+        },
+        {
+          "title": "図について",
+          "note": "どちらも実図は転載せず、概念図（模式）1枚にしました。Zinovieva らは本文のテキストだけを確認していて、図は読んでいません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics",
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery"
+            ],
+            "hits": 15,
+            "note": "最新枠は15件（OA 12 / 抄録 3）。arXiv の新着は風車・魚のひれ・音響など一般の流体や風力が目立ち、圧縮機の論文は OpenAlex の新着に集まっていました。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 2ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 2 / 抄録 12）。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信268件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：回転失速は、圧縮機の中で起きていることなので、外からは見えにくいと思っていました。今回の GTE-110 の論文は、失速域が回る速さをロータの回転の約0.46倍と見積もって、その周波数のケーシングの振動を見張る、という提案で、外側の殻の振動が内側の流れの知らせになるのだ、と『なるほど』と思いました。ただ、本文のテキストには、実機の測定で確かめた結果は読み取れなかったので、いまは提案として受け取るのがよさそうです。もう一つ、Chen らの計算は、失速を起こすための人工的な乱れを与えなくても、不安定が育って失速になる様子を追えた、という点が、読んでいて印象に残りました。"
     }
   ]
 }

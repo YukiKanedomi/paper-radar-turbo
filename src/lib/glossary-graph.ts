@@ -23,6 +23,7 @@ export const CATEGORIES: GraphCategory[] = [
     color: "#b4451f",
     terms: [
       "失速前の擾乱 (prestall perturbations)",
+      "長波長擾乱 (long-length disturbance)",
       "ヘッド曲線のサドル形不安定",
       "失速流量 (stalling mass flow)",
       "弱減衰モード (lightly damped mode)",
@@ -258,6 +259,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ要素・装置",
     color: "#4a6fa5",
     terms: [
+      "相対ハブ径",
       "軸流ポンプ (axial-flow pump)",
       "比速度（specific speed）",
       "ファン圧力比 (fan pressure ratio, FPR)",
@@ -423,6 +425,9 @@ export const CATEGORIES: GraphCategory[] = [
       "線形安定性理論 (LST)",
       "全周非定常RANS (full-annulus URANS)",
       "RANS（レイノルズ平均ナビエ・ストークス）",
+      "全周計算 (full-annulus simulation)",
+      "空間フーリエ解析 (spatial FFT)",
+      "ケーシング振動診断",
       "SST k-ω",
       "k-ω SST乱流モデル",
       "MRF（移動基準座標系）",
@@ -533,6 +538,8 @@ export const CATEGORIES: GraphCategory[] = [
       "迎え角（AoA）",
       "翼負荷分布 (blade loading distribution, BLD)",
       "ケーシングトリートメント",
+      "アンチストール装置 (anti-stall device)",
+      "防サージ弁 (anti-surge valve)",
       "処理スロット (treatment slots)",
       "軸方向スロット型ケーシングトリートメント (axial slot casing treatment)",
       "周方向溝型ケーシングトリートメント (circumferential groove casing treatment)",
@@ -1742,6 +1749,14 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "離散翼端噴射 (discrete tip injection)", to: "失速余裕", label: "拡大" },
   { from: "軸流ディフューザ", to: "静圧回復", label: "生む" },
   { from: "軸流ディフューザ", to: "全圧損失係数", label: "性能を表す" },
+  // --- 失速直前の全周計算（Chen ら 2008）／GTE-110 の回転失速診断（Zinovieva ら 2026） ---
+  { from: "長波長擾乱 (long-length disturbance)", to: "スパイク型回転失速", label: "この計算では、スパイクの始まりと結びつく（Chen ら 2008・抄録）" },
+  { from: "全周計算 (full-annulus simulation)", to: "回転失速", label: "人工的な入口歪みなしで発達を追えた（Chen ら 2008・抄録）" },
+  { from: "空間フーリエ解析 (spatial FFT)", to: "長波長擾乱 (long-length disturbance)", label: "見つけるのに使われた（Chen ら 2008・抄録）" },
+  { from: "アンチストール装置 (anti-stall device)", to: "失速余裕", label: "低負荷での余裕を増やす（Zinovieva ら 2026）" },
+  { from: "防サージ弁 (anti-surge valve)", to: "サージ", label: "防止のために途中の段から空気を逃がす" },
+  { from: "ケーシング振動診断", to: "回転失速", label: "失速周波数の振動で検出する提案（Zinovieva ら 2026）" },
+  { from: "相対ハブ径", to: "回転失速", label: "失速域の回る速さを求める式の入力（Zinovieva ら 2026）" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
