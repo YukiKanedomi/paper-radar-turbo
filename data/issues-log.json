@@ -11548,6 +11548,78 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信268件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：回転失速は、圧縮機の中で起きていることなので、外からは見えにくいと思っていました。今回の GTE-110 の論文は、失速域が回る速さをロータの回転の約0.46倍と見積もって、その周波数のケーシングの振動を見張る、という提案で、外側の殻の振動が内側の流れの知らせになるのだ、と『なるほど』と思いました。ただ、本文のテキストには、実機の測定で確かめた結果は読み取れなかったので、いまは提案として受け取るのがよさそうです。もう一つ、Chen らの計算は、失速を起こすための人工的な乱れを与えなくても、不安定が育って失速になる様子を追えた、という点が、読んでいて印象に残りました。"
+    },
+    {
+      "date": "2026-12-12",
+      "status": "published",
+      "headline": "高圧タービンの翼端に斜めのリブを付けると漏れが大きく減る、という数値計算（最新・抄録ベース）と、フィルム冷却の孔の形を5種類で比べ、出口の渦度で説明する定番（抄録ベース）",
+      "intro": "今日は『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』『shock boundary layer interaction compressor』『wake mixing unsteady turbomachinery』『boundary layer transition turbine blade』の6語（最新枠）と、『boundary layer transition turbine blade』『corner separation compressor』『blade flutter aeroelasticity』『supercritical CO2 turbomachinery』『wind turbine wake aerodynamics』『film cooling turbine heat transfer』『inlet distortion fan aerodynamics』『diffuser stall pressure recovery』の8語（定番枠・被引用順3ページ目）で探しました。最新枠は、高圧タービンの翼端のくぼみに、斜めのリブを付けた形（ICRib）を提案し、漏れ・損失・熱の伝わり方を数値計算で調べた Wang ら（2026）です。定番枠は、ガスタービン条件に近い範囲で、フィルム冷却の孔の形を5種類比べ、孔から出る流れの渦度で下流の流れを説明した Hyams と Leylek（印刷は2000年）です。どちらも出版社の有料論文で、全文は読めないため、2本とも抄録の範囲だけで書いた「抄録ベース」の号です。今日の候補にあった全文OAの論文（圧縮機の設計流量係数の論文など）は、抄録を確かめられなかったため、見送りました。",
+      "picked": [
+        {
+          "id": "doi:10.1063/5.0358604",
+          "title": "高圧タービンの、斜めのリブをつけたくぼみ型翼端における、渦の並びの組み替えと、空力と熱の性能",
+          "why": "最新枠で、翼端漏れという流れの現象と、渦が渦を生む連鎖が主役で、抄録の範囲だけで誠実に紹介できたため。"
+        },
+        {
+          "id": "doi:10.1115/1.555435",
+          "title": "フィルム冷却の物理の詳しい分析 第3部：流れ方向に噴き出す、形をつけた孔",
+          "why": "定番枠で、孔の出口の渦という流れの見方が主役で、抄録が具体的で、抄録の範囲だけで書けたため。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "忠実性チェックでの修正",
+          "note": "1回目は、Wang らに med 6件・low 5件、Hyams らに med 1件・low 6件でした。主な修正は、66.3% が『漏れ量』ではなく『面平均の漏れ質量流束』の数字だと言い方をそろえたこと、数値の比べた相手が抄録の数値の文に書かれていないと明記したこと、scraping vortex の訳、概念図で『渦度の分析』を因果の途中の段にしていた箇所を外したことです。2回目は2本とも med なしで、low 5件も直しました（low 5件を修正）。忠実性チェックは合計2体です。"
+        },
+        {
+          "title": "年について",
+          "note": "Hyams と Leylek は、OpenAlex と Crossref にオンライン公開日の1997年も記録されていますが、印刷版は Journal of Turbomachinery 122巻1号（2000年）なので、年は2000としています。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠の Liu ら（圧縮機の設計流量係数・SSRN の査読前の版のみ）は、抄録を取得できなかったため見送りました。ほかは、機械学習や数値手法が主役、風車・キャピラリ噴流などターボ機械から遠いものが多く、流れ現象が主役のものを選びました。定番枠は風車や燃焼器の論文が多く、同じ被引用数のフィルム冷却の論文（Heidmann と Ekkad 2008 のアンチボルテックス孔など）も有力でした（まだ配信していないので、また候補に出ることがあります）。"
+        },
+        {
+          "title": "図について",
+          "note": "どちらも抄録ベースなので、実図は転載せず、概念図（模式）1枚にしました。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade"
+            ],
+            "hits": 13,
+            "note": "最新枠は13件（OA 6 / 抄録 7）。arXiv の新着は乱流境界層の閉じ込め式や回転噴流など、一般の流体が多く、タービンの論文は OpenAlex の新着に集まっていました。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 3ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics",
+              "diffuser stall pressure recovery"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 3 / 抄録 11）。風車と膜冷却の論文が目立ちました。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信270件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：今回の翼端の論文は、渦が渦を生んで、何段もの壁のように漏れをせき止める、という見方が『なるほど』でした。抄録によれば、斜めのリブでくぼみが広がると、そこで新しい渦ができ、それがもとの渦のまわりを変えてさらに別の渦が分かれていきます。ただ、これは数値計算の結果で、実験で確かめたかどうかは抄録からは分かりませんでした。もう一つ、フィルム冷却の論文では、孔から出る流れを『渦度』という見方で整理すると、そのあとの流れが説明しやすくなる、という点が印象に残りました。孔の形のちがいを、渦の言葉で読むのだなと思いました。"
     }
   ]
 }

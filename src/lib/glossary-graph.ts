@@ -233,6 +233,10 @@ export const CATEGORIES: GraphCategory[] = [
       "キャビティ渦 (cavity vortex)",
       "ヌセルト数 (Nusselt number)",
       "スクレイピング渦 (scraping vortex)",
+      "傾斜リブ付きキャビティ翼端 (ICRib)",
+      "圧力面渦 (pressure-side vortex, PSV)",
+      "多段の渦バリア (multistage vortex barrier)",
+      "高圧タービン (HPT)",
       "空力損失係数 (aerodynamic loss coefficient)",
       "衝撃波・渦干渉 (shock-vortex interaction)",
       "損失遅れ (loss lag)",
@@ -425,6 +429,7 @@ export const CATEGORIES: GraphCategory[] = [
       "線形安定性理論 (LST)",
       "全周非定常RANS (full-annulus URANS)",
       "RANS（レイノルズ平均ナビエ・ストークス）",
+      "壁関数 (wall function)",
       "全周計算 (full-annulus simulation)",
       "空間フーリエ解析 (spatial FFT)",
       "ケーシング振動診断",
@@ -1757,6 +1762,13 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "防サージ弁 (anti-surge valve)", to: "サージ", label: "防止のために途中の段から空気を逃がす" },
   { from: "ケーシング振動診断", to: "回転失速", label: "失速周波数の振動で検出する提案（Zinovieva ら 2026）" },
   { from: "相対ハブ径", to: "回転失速", label: "失速域の回る速さを求める式の入力（Zinovieva ら 2026）" },
+  // --- 傾斜リブ付きキャビティ翼端（Wang ら 2026・抄録） ---
+  { from: "傾斜リブ付きキャビティ翼端 (ICRib)", to: "翼端漏れ流れ (tip leakage flow)", label: "漏れの低減をねらう（Wang ら 2026・抄録）" },
+  { from: "圧力面渦 (pressure-side vortex, PSV)", to: "スクレイピング渦 (scraping vortex)", label: "一次の渦対（Wang ら 2026・抄録）" },
+  { from: "多段の渦バリア (multistage vortex barrier)", to: "翼端漏れ流れ (tip leakage flow)", label: "漏れの通り道を伸ばし、流出を遅らせる（Wang ら 2026・抄録）" },
+  // --- フィルム冷却孔の形（Hyams & Leylek 2000・抄録） ---
+  { from: "渦度 (vorticity)", to: "シェイプドフィルム孔 (shaped film hole)", label: "孔出口の渦度の分析が下流の流れの説明に役立つ（Hyams & Leylek・抄録）" },
+  { from: "壁関数 (wall function)", to: "RANS（レイノルズ平均ナビエ・ストークス）", label: "壁近傍の扱いを近似する" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
