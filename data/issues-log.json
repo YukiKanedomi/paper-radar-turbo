@@ -11620,6 +11620,63 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信270件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今回の翼端の論文は、渦が渦を生んで、何段もの壁のように漏れをせき止める、という見方が『なるほど』でした。抄録によれば、斜めのリブでくぼみが広がると、そこで新しい渦ができ、それがもとの渦のまわりを変えてさらに別の渦が分かれていきます。ただ、これは数値計算の結果で、実験で確かめたかどうかは抄録からは分かりませんでした。もう一つ、フィルム冷却の論文では、孔から出る流れを『渦度』という見方で整理すると、そのあとの流れが説明しやすくなる、という点が印象に残りました。孔の形のちがいを、渦の言葉で読むのだなと思いました。"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "skipped",
+      "headline": "お休み — 最新（Gao ら 2026）と定番（Inoue ら 2000）、さらに次点（Sansica ら 2026・Liu ら 2008）まで、2回の点検後も言い過ぎが残り前号のまま",
+      "intro": "今日は『corner separation compressor』『blade flutter aeroelasticity』『supercritical CO2 turbomachinery』『wind turbine wake aerodynamics』『film cooling turbine heat transfer』『inlet distortion fan aerodynamics』の6語（最新枠）と、『cavitation pump impeller』『rotor stator interaction unsteady』『centrifugal compressor aerodynamics』『axial compressor aerodynamics』『turbine aerodynamics』『surge rotating stall』『rotating stall inception spike』『secondary flow endwall turbomachinery』の8語（定番枠・被引用順1ページ目）で探しました。最新枠は、羽根の振動と流れを交互に解く連成が空力減衰に生む誤差を式で予測した Gao ら（2026・arXiv）、定番枠は、軸流圧縮機ロータで短い波長の失速セルが急には育たず数を増やす様子を実験で調べた Inoue ら（2000）を、どちらも抄録ベースで作りました。1回目の点検で指摘があり、直して2回目に出しましたが、Gao らは抄録に無い「広く使われる」といった言い回し、Inoue らは測定法の役割の書き方が med として残りました。決まりどおり2ラウンドで打ち切って保留にし、次点（最新: Sansica ら 2026 の衝撃波バフェットの総説、定番: Liu ら 2008 の翼端渦の乱流モデル評価）に切り替えましたが、こちらも2回目の点検で、抄録の unsteady（非定常）を「不安定」と訳していたことと、見出しの範囲の書き方が med として残りました。読んでいない物を読んだように書かないため、今日は無理に出さずお休みにします。",
+      "picked": [],
+      "aside": [
+        {
+          "title": "保留した論文と理由",
+          "note": "Gao ら（2026・arXiv・抄録ベース）：1回目に med 6件・low 2件（「構造減衰がない」という条件の書き落とし、モード補正・荷重予測子の仕組みの推測など）、直した2回目に med 1件（抄録に無い「広く使われる・よく使われる・簡単な」）・low 数件。Inoue ら（2000・Journal of Turbomachinery・抄録ベース）：1回目に med 2件（hook の一般化、vortex leg の訳）、2回目に med 1件（二重位相固定平均を、セル数が増える経過の測定に使ったように書いていた）。Sansica ら（2026・arXiv・総説・抄録ベース）：1回目に med 5件、2回目に med 1件（unsteady を「不安定」と訳していた）。Liu ら（2008・Journal of Propulsion and Power・抄録ベース）：1回目に med 3件（ステレオPIVの測定を本論文の作業のように書いていた等）、2回目に med 1件（小見出しだけ範囲の限定が戻っていた）。いずれも数値や固有名の捏造は見つかりませんでした。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠の Study on flow control mechanism of tandem cascade…（Sun ら）、圧縮機コーナー流れの機械学習代数応力モデル（Ren ら）、低抵抗の端壁形状（Liu ら・SSRN）、遷音速圧縮機の ZLES（An ら）は、出版社が抄録を出しておらず、OpenAlex・Crossref・Semantic Scholar でも取れなかったため、抄録を確かめられず見送りました。残りの最新枠は、流れ現象の主役がターボ機械から遠いものでした。定番枠の次点（遠心ポンプのキャビテーション、遷音速圧縮機ロータの後退・傾斜など）は、最新枠が揃わないため試していません。"
+        },
+        {
+          "title": "点検の回数",
+          "note": "今日の忠実性チェックは4体（最新・定番の2本を1体にまとめた初回と再検証で2体、次点の2本で同じく2体）で、上限6体の範囲です。1論文2ラウンドの上限に従い、これ以上は試していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics"
+            ],
+            "hits": 16,
+            "note": "最新枠は16件（OA 10 / 抄録 6）。arXiv の新着は一般の流体力学が多く、ターボ機械の論文は OpenAlex の新着に集まっていましたが、その多くは出版社が抄録を出していませんでした。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 1ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady",
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics",
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 2 / 抄録 12）。風車・ポンプの論文も混じっていました。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信272件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：今日は出せませんでしたが、「なるほど」と思ったことがあります。衝撃波バフェットの抄録にある unsteady は「時間とともに変わる」という意味で、「不安定（unstable）」とは別の言葉だ、という点です。私は気づかずに「不安定な干渉」と訳していて、点検で指摘されました。同じように見える言葉でも、この分野では区別が大事なのだと感じました。止まった理由は、そのように、抄録に書いてある範囲をほんの少し越えた言い回しが残ったことでした。"
     }
   ]
 }
