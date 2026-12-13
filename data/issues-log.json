@@ -11677,6 +11677,63 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信272件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今日は出せませんでしたが、「なるほど」と思ったことがあります。衝撃波バフェットの抄録にある unsteady は「時間とともに変わる」という意味で、「不安定（unstable）」とは別の言葉だ、という点です。私は気づかずに「不安定な干渉」と訳していて、点検で指摘されました。同じように見える言葉でも、この分野では区別が大事なのだと感じました。止まった理由は、そのように、抄録に書いてある範囲をほんの少し越えた言い回しが残ったことでした。"
+    },
+    {
+      "date": "2026-12-14",
+      "status": "skipped",
+      "headline": "お休み — 最新枠の2本（Gu ら 2026・Ardaneh ら 2026）が、2回の点検後も言い回しの med が1件ずつ残り、前号のまま",
+      "intro": "今日は『diffuser stall pressure recovery』『cavitation pump impeller』『rotor stator interaction unsteady』『centrifugal compressor aerodynamics』『axial compressor aerodynamics』『turbine aerodynamics』の6語（最新枠）と、『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』『shock boundary layer interaction compressor』『wake mixing unsteady turbomachinery』『boundary layer transition turbine blade』『corner separation compressor』『blade flutter aeroelasticity』の8語（定番枠・被引用順2ページ目）で探しました。最新枠からは、斜流ポンプのキャビテーションで圧力の揺れが羽根通過のリズムから低周波へ散ることを示した Gu ら（2026・全文を読んで作成）を選び、定番枠からは、低圧タービンの翼の背中側で、後流が通るたびに剥離泡が縮んでまた伸びる様子を平板の実験でとらえた Coull & Hodson（2011・抄録ベース）を選びました。Gu ら（全文）は、1回目の点検の後に直し、2回目で、序論の「やさしい」版が、原文の「強く関わりあうかもしれない（may）」という推量を断定にしていた点が med として残りました。決まりの2ラウンドで保留にし、最新枠の次点として Ardaneh ら（2026・小型 ORC 用の超音速放射流入タービンの非定常解析・抄録ベース）に切り替えましたが、こちらも2回目の点検で、深掘りの「やさしい」版の1か所（「ロータの流れがそろう」と言い切った書き方。抄録は「より一様になる」）の直し漏れが med として残りました。最新枠が揃わない以上、各トピック最新＋定番の2件セットで出せないため、今日は無理に出さずお休みにします（点検に使った体数は5体で、上限6体の範囲です）。",
+      "picked": [],
+      "aside": [
+        {
+          "title": "保留した論文と理由",
+          "note": "Gu ら（2026・Journal of Applied Fluid Mechanics・全文）：1回目に med 1件（σ＝0.583 の空洞の広がりを「弦長の大部分」と書いた。原文は「かなりの部分」）・low 5件、直した2回目に med 1件（序論の「やさしい」版で、原文の推量「may」が消えて断定になっていた）・low 3件。Ardaneh ら（2026・Journal of Engineering for Gas Turbines and Power・抄録ベース）：1回目に med 3件（「一様になる」の言い過ぎ、hook の「設計より低い回転数だと」という一般化、図の「低回転数で増える」という書き方）・low 8件、直した2回目に med 1件（深掘り「やさしい」版の「そろう」の直し漏れ）・low 数件。いずれも数値や固有名の捏造は見つかりませんでした。保留の理由は、言い回しが原文・抄録より少し強い箇所が残ったことです。"
+        },
+        {
+          "title": "点検は通ったが、出さなかった論文",
+          "note": "定番枠の Coull & Hodson（2011・Journal of Fluid Mechanics・抄録ベース）は、1回目に med 2件（「しばらく後」という訳が抄録の「少し後」より長く読めること、静穏域の定義が抄録を越えていたこと）を直し、2回目は low だけで ok でした。ただし最新枠が揃わなかったため、今日は出していません。次に候補に残るかは、あすの検索次第です。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠の Gao ら（arXiv・翼振動の連成計算）は昨日保留した論文のため、今日は試していません。最新枠の Study on the cavitation characteristics at the impeller leading edge in a high-temperature double-suction centrifugal pump（Yin ら）は、候補データに抄録が無く、抄録を確かめていないので見送りました。残りの最新枠は、風車のブレード設計（2017年）、乱流境界層の閉じた式、粘塑性流体の噴流など、ターボ機械から遠いものでした。定番枠の次点は、最新枠が揃わないため試していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady",
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics"
+            ],
+            "hits": 15,
+            "note": "最新枠は15件（OA 11 / 抄録 4）。OA 11件のうち、流れの物理が主役でターボ機械に近いのは、ポンプのキャビテーション（Gu ら）や、放射流入タービン（Ardaneh ら）など数件でした。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 2ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 0 / 抄録 14）。この日の定番枠は、すべて出版社の抄録ベースでした。候補データには抄録が入っておらず、OpenAlex と Crossref で個別に取りました。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信272件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：今日は出せませんでしたが、「なるほど」と思ったことがあります。論文が「〜かもしれない（may）」と慎重に書いたところを、私の「やさしい」版の要約では「〜と述べます」と言い切ってしまっていて、点検で指摘されました。やさしく書くときほど、推量のことばを落としやすい、ということです。もうひとつ、「しばらく後」と「少し後」は日本語では近く見えますが、抄録の \"a short time after\" は後者です。ことばのわずかな差が、読む人に伝わる時間の長さを変えてしまうのだと感じました。"
     }
   ]
 }
