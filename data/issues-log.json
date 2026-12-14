@@ -11734,6 +11734,74 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信272件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今日は出せませんでしたが、「なるほど」と思ったことがあります。論文が「〜かもしれない（may）」と慎重に書いたところを、私の「やさしい」版の要約では「〜と述べます」と言い切ってしまっていて、点検で指摘されました。やさしく書くときほど、推量のことばを落としやすい、ということです。もうひとつ、「しばらく後」と「少し後」は日本語では近く見えますが、抄録の \"a short time after\" は後者です。ことばのわずかな差が、読む人に伝わる時間の長さを変えてしまうのだと感じました。"
+    },
+    {
+      "date": "2026-12-15",
+      "status": "published",
+      "headline": "11列の圧縮機の「途中の列」の損失は、約3/4が翼の表面で、約1/4が上流の後流の混ざりで生まれる（Lopes ら 2026）と、円形孔のまま渦を打ち消すフィルム冷却孔（Heidmann & Ekkad 2008）",
+      "intro": "今日は、最新枠の6語（surge rotating stall／rotating stall inception spike／secondary flow endwall turbomachinery／tip leakage vortex loss／tip clearance flow loss／turbomachinery loss mechanisms）と、定番枠の8語（被引用順3ページ目）で探しました。最新枠は14件（OA 7／抄録 7）、定番枠は14件（OA 2／抄録 12）。最新枠からは、11列の多段軸流圧縮機を壁面まで細かく解いた計算で、途中の列の損失がどこで生まれるかを調べた Lopes ら（2026・arXiv・CC BY 4.0・全文を読んで作成）を選びました。定番枠からは、タービン翼のフィルム冷却孔で、円形孔の「悪い渦」を打ち消す形を提案した Heidmann & Ekkad（2008・抄録ベース）を選びました。定番枠の候補データには抄録が入っておらず、Crossref で抄録を確かめています。今日は最新が全文、定番が抄録ベースの組み合わせです。",
+      "picked": [
+        {
+          "id": "arxiv:2612.18286",
+          "title": "Loss generation and energy budgets in the embedded rows of a multistage axial compressor（Lopes ら 2026）",
+          "why": "最新枠。失速・サージではないものの、圧縮機の損失という流れの物理が主役で、全文が CC BY 4.0 で読め、著者自身の図を出典つきで載せられるため。"
+        },
+        {
+          "id": "doi:10.1115/1.2777194",
+          "title": "A Novel Antivortex Turbine Film-Cooling Hole Concept（Heidmann & Ekkad 2008）",
+          "why": "定番枠。孔から出る噴流の渦度という流れの現象が主役で、抄録だけでも要点が追えるため（抄録ベース）。前号のフィルム冷却（12/12）とは、孔の形の考え方が違う別の論文です。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "点検の経過",
+          "note": "点検は Opus の faithfulness-check で、1回目に2本（Lopes ら・Heidmann & Ekkad）を並行して検査し、どちらも med が残りました（Lopes ら：列の取り違え1・「のみ」の言い切り1・表の対象の限定1・40%の帰属1／Heidmann & Ekkad：抄録の「結びつく」を因果で書いた3・抄録にない adiabatic の追加1）。直してまとめて再点検した結果、2本とも ok（low のみ）でした。low の指摘は、既存用語との表記統一のために残した「対流熱伝達係数」の語と、被引用の注記を除き修正しました。点検に使った体数は3体で、上限6体の範囲です。"
+        },
+        {
+          "title": "被引用数を出さなかった理由",
+          "note": "Heidmann & Ekkad の被引用数は、OpenAlex（156）と Semantic Scholar（173）で値が違うため、数値は出していません。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "最新枠の Evolution of boundary-layer turbulent fluctuations towards stall inception…（Liang ら 2026・OA）は、候補データに抄録が無く、今日は確かめきれないので見送りました。Loss generation の姉妹的な内容の Frequency transition mechanism…（二段失速）は抄録ベースで、次点として残しています。定番枠は、風車（Darrieus・浮体式）や微小ガスタービンの燃焼（アンモニア噴霧）など、ターボ機械の流れの物理から遠いものが目立ちました。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms"
+            ],
+            "hits": 14,
+            "note": "最新枠は14件（OA 7／抄録 7）。流れの物理が主役でターボ機械に近いのは、多段圧縮機の損失（Lopes ら）、環状翼列の失速発生（Liang ら）、二段失速（周方向入口歪み）、深層学習によるサージ・旋回失速の制御などでした。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 3ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics",
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady",
+              "centrifugal compressor aerodynamics"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 2／抄録 12）。候補データには抄録が入っておらず、選んだ論文の抄録は Crossref で確かめました。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信272件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：今日「なるほど」と思ったのは、圧縮機の損失が、翼の表面で生まれる分と、上流の後流が下流の列の中で混ざる分に分けて数えられる、という見方です。Lopes らの計算では、前者の約3/4はどの列でもほぼ同じで、段が進むほど増えるのは後者だけでした。設計で「境界面でまとめて混ぜる」と扱っているものが、実際は次の列の通路の中で、じわじわ生まれている、という絵が頭に浮かびました。もう一つは、フィルム冷却のほうです。孔の形をあれこれ複雑にするのではなく、円い孔のままで、噴流の「悪い渦」を打ち消すことを狙う、という発想が面白いと思いました（こちらは抄録だけを読んでいるので、孔の形の中身までは分かりません）。"
     }
   ]
 }

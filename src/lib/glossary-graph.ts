@@ -161,6 +161,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "損失機構",
     color: "#1a5e54",
     terms: [
+      "チョップド・ウェイク (chopped wake)",
       "壁面損失 (wall loss)",
       "拡散係数 (diffusion factor)",
       "ソリディティ (solidity)",
@@ -389,6 +390,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "数値解析・手法",
     color: "#7a6a9b",
     terms: [
+      "埋め込み列 (embedded row)",
+      "ミキシングプレーン (mixing plane)",
       "L9直交表 (L9 orthogonal array)",
       "ケーシング壁面圧力計測 (casing wall pressure measurement)",
       "混合距離モデル (mixing length model)",
@@ -628,6 +631,10 @@ export const CATEGORIES: GraphCategory[] = [
     label: "遷移・伝熱",
     color: "#8f5a6d",
     terms: [
+      "アンチボーテックス孔 (antivortex hole)",
+      "噴流の剥離 (jet separation)",
+      "フィルム効率 (film effectiveness)",
+      "正味熱流束低減 (net heat flux reduction)",
       "層流",
       "乱流",
       "層流-乱流遷移",
@@ -776,6 +783,9 @@ export const CATEGORIES: GraphCategory[] = [
     label: "乱流理論・カスケード",
     color: "#2f7f8f",
     terms: [
+      "負の生産 (negative production)",
+      "圧力輸送 (pressure transport)",
+      "三波相互作用 (triadic interaction)",
       "エネルギーカスケード",
       "運動量収支 (momentum balance)",
       "逆カスケード",
@@ -1769,6 +1779,13 @@ export const CURATED_EDGES: CuratedEdge[] = [
   // --- フィルム冷却孔の形（Hyams & Leylek 2000・抄録） ---
   { from: "渦度 (vorticity)", to: "シェイプドフィルム孔 (shaped film hole)", label: "孔出口の渦度の分析が下流の流れの説明に役立つ（Hyams & Leylek・抄録）" },
   { from: "壁関数 (wall function)", to: "RANS（レイノルズ平均ナビエ・ストークス）", label: "壁近傍の扱いを近似する" },
+  // --- 11列圧縮機の損失収支（Lopes ら 2026）／アンチボーテックス冷却孔（Heidmann & Ekkad 2008・抄録） ---
+  { from: "チョップド・ウェイク (chopped wake)", to: "後流（ウェイク）", label: "上流列の後流が下流列の翼に切られたもの" },
+  { from: "圧力輸送 (pressure transport)", to: "乱流運動エネルギー (turbulent kinetic energy)", label: "収支の輸送項の一つ" },
+  { from: "ミキシングプレーン (mixing plane)", to: "混合損失", label: "上流後流の混合損失を境界面に計上する（Lopes ら 2026）" },
+  { from: "アンチボーテックス孔 (antivortex hole)", to: "フィルム冷却", label: "冷却孔の形の一つ（Heidmann & Ekkad 2008・抄録）" },
+  { from: "アンチボーテックス孔 (antivortex hole)", to: "渦度 (vorticity)", label: "円形孔の有害な渦度を打ち消すねらい（Heidmann & Ekkad 2008・抄録）" },
+  { from: "噴流の剥離 (jet separation)", to: "フィルム冷却", label: "円形孔の渦度と結びつく現象（抄録）" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
