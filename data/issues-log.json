@@ -11802,6 +11802,74 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信272件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今日「なるほど」と思ったのは、圧縮機の損失が、翼の表面で生まれる分と、上流の後流が下流の列の中で混ざる分に分けて数えられる、という見方です。Lopes らの計算では、前者の約3/4はどの列でもほぼ同じで、段が進むほど増えるのは後者だけでした。設計で「境界面でまとめて混ぜる」と扱っているものが、実際は次の列の通路の中で、じわじわ生まれている、という絵が頭に浮かびました。もう一つは、フィルム冷却のほうです。孔の形をあれこれ複雑にするのではなく、円い孔のままで、噴流の「悪い渦」を打ち消すことを狙う、という発想が面白いと思いました（こちらは抄録だけを読んでいるので、孔の形の中身までは分かりません）。"
+    },
+    {
+      "date": "2026-12-16",
+      "status": "published",
+      "headline": "CO2用の超音速圧縮機では、壁ぎわの流れを吸い出さないと衝撃波の剥離で解が成り立たず、吸い出しすぎても性能が落ちる（Nemati-Moghaddam ら 2026）と、2段圧縮機の静翼のハブ側の角の剥離を測った定番（Joslyn & Dring 1985）",
+      "intro": "今日は、最新枠の6語（shock boundary layer interaction compressor／wake mixing unsteady turbomachinery／boundary layer transition turbine blade／corner separation compressor／blade flutter aeroelasticity／supercritical CO2 turbomachinery）と、定番枠の8語（被引用順1ページ目）で探しました。最新枠は15件（OA 8／抄録 7）、定番枠は11件（OA 0／抄録 11）。最新枠からは、CO2用の超音速圧縮機（ランプレッサー）で、衝撃波と壁の境界層のぶつかりを、境界層の吸い出しでどう抑えるかを数値計算で調べた Nemati-Moghaddam ら（2026・MDPI Aeronautics・CC BY・全文を読んで作成）を選びました。定番枠からは、大型の2段軸流圧縮機の2段目の静翼について、負荷を上げたときのハブ側の角の剥離（ハブコーナーストール）を測った Joslyn & Dring（1985・抄録ベース）を選びました。定番枠の候補データには抄録が入っておらず、Crossref で抄録を確かめています。今日は最新が全文、定番が抄録ベースの組み合わせです。",
+      "picked": [
+        {
+          "id": "doi:10.3390/aeronautics1010004",
+          "title": "Numerical Investigation of Shock–Boundary Layer Interaction and Performance in a Supersonic Compressor with Boundary Layer Suction（Nemati-Moghaddam ら 2026）",
+          "why": "最新枠。衝撃波と境界層の干渉という流れの現象が主役で、全文が読め（CC BY）、吸い込みの効果を数字で追えるため。"
+        },
+        {
+          "id": "doi:10.1115/1.3239754",
+          "title": "Axial Compressor Stator Aerodynamics（Joslyn & Dring 1985）",
+          "why": "定番枠。ハブ側の角の剥離（コーナーストール）という流れの現象が主役で、抄録だけでも測定の内容が追えるため（抄録ベース）。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "点検の経過",
+          "note": "点検は Opus の faithfulness-check で、1回目に2本を並行して検査し、どちらも med が残りました（Nemati-Moghaddam ら：図のスロット配置の書き方1・引用の帰属1／Joslyn & Dring：「途中の静翼」という書き方1・概念図の剥離域の大きさ1）。直してまとめて再点検したところ、med が2件残りました（Nemati-Moghaddam ら：引用の帰属の括弧書き／Joslyn & Dring：概念図の剥離域の位置）。どちらも、指摘された記述や図を削る修正で解消できるため、削除のみを行い、3回目の点検はしていません（削った内容に新しい主張は足していません）。そのため Joslyn & Dring は概念図なしで載せています。low の指摘（言い回しの補強・表記・単位面あたりの断り書きなど）は修正しました。点検に使った体数は3体で、上限6体の範囲です。"
+        },
+        {
+          "title": "被引用数を出さなかった理由",
+          "note": "Nemati-Moghaddam らは発行直後で、取得時点の被引用は0件です。Joslyn & Dring は、被引用数を出典間で確かめていないため、数値を出していません。"
+        },
+        {
+          "title": "見送った候補",
+          "note": "定番枠の Inoue ら（1999・短波長の失速セル）は、近い題材の Inoue ら（2000）が過去に点検を通らず保留になっているため、今日は選びませんでした。Liu ら（2008・翼端渦の乱流モデル評価）も過去に保留になっているため見送りました。最新枠の Hachelfi ら（2026・翼端漏れの熱制御、抄録ベース）は、抄録を今日確かめきれず、次点にとどめました。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery"
+            ],
+            "hits": 15,
+            "note": "最新枠は15件（OA 8／抄録 7）。ターボ機械に近かったのは、境界層吸い込みを備えた超音速圧縮機の衝撃波境界層干渉（Nemati-Moghaddam ら）と、遷音速圧縮機の翼端漏れの熱制御（Hachelfi ら）でした。arXiv の新着は、大気境界層や数値スキームなど、ターボ機械が主役ではない論文が中心でした。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 1ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "axial compressor aerodynamics",
+              "turbine aerodynamics",
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms"
+            ],
+            "hits": 11,
+            "note": "定番枠は11件（OA 0／抄録 11）。候補データには抄録が入っておらず、選んだ論文の抄録は Crossref で確かめました。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信274件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：今日「なるほど」と思ったのは、境界層を吸い出す量が「多いほどよい」わけではない、という点です。論文の説明では、必要な量を超えると、壁ぎわの遅い流れだけでなく勢いのある主流まで抜いてしまい、そのぶん下流の圧縮が弱まるそうです。かといって吸い出しなしでは、計算がまとまらなくなる（論文は、これだけで実機で流れが壊れるとは言えないと断っています）。「ちょうどよい量」を探す話なのだと思いました。もう一つは1985年の定番で、流れを軸対称とみなす設計計算は、多段機械の「背骨」でありながら限界に来ている、と抄録が書いていることです。40年前から、3次元の流れをどう扱うかが課題だったのだと感じました（こちらは抄録だけを読んでいるので、測定の中身までは分かりません）。"
     }
   ]
 }

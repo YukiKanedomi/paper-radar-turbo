@@ -161,6 +161,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "損失機構",
     color: "#1a5e54",
     terms: [
+      "翼負荷 (blade loading)",
       "チョップド・ウェイク (chopped wake)",
       "壁面損失 (wall loss)",
       "拡散係数 (diffusion factor)",
@@ -264,6 +265,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ要素・装置",
     color: "#4a6fa5",
     terms: [
+      "ランプレッサー (rampressor)",
+      "静翼 (stator)",
       "相対ハブ径",
       "軸流ポンプ (axial-flow pump)",
       "比速度（specific speed）",
@@ -390,6 +393,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "数値解析・手法",
     color: "#7a6a9b",
     terms: [
+      "MSRF（移動単一基準座標系）",
+      "流れの可視化 (flow visualization)",
       "埋め込み列 (embedded row)",
       "ミキシングプレーン (mixing plane)",
       "L9直交表 (L9 orthogonal array)",
@@ -1786,6 +1791,13 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "アンチボーテックス孔 (antivortex hole)", to: "フィルム冷却", label: "冷却孔の形の一つ（Heidmann & Ekkad 2008・抄録）" },
   { from: "アンチボーテックス孔 (antivortex hole)", to: "渦度 (vorticity)", label: "円形孔の有害な渦度を打ち消すねらい（Heidmann & Ekkad 2008・抄録）" },
   { from: "噴流の剥離 (jet separation)", to: "フィルム冷却", label: "円形孔の渦度と結びつく現象（抄録）" },
+  // --- 超音速圧縮機の境界層吸い込み（Nemati-Moghaddam ら 2026）／静翼のハブコーナー剥離（Joslyn & Dring 1985・抄録） ---
+  { from: "ランプレッサー (rampressor)", to: "衝撃波境界層干渉 (SBLI)", label: "流れ路内で性能を左右する（Nemati-Moghaddam ら 2026）" },
+  { from: "境界層吸込み制御 (boundary layer suction control)", to: "衝撃波境界層干渉 (SBLI)", label: "干渉の悪影響をやわらげる" },
+  { from: "ランプレッサー (rampressor)", to: "斜め衝撃波 (oblique shock wave)", label: "圧縮ランプで生じる（Nemati-Moghaddam ら 2026）" },
+  { from: "ハブコーナー剥離", to: "スルーフロー理論", label: "軸対称の計算では表しにくい3次元流れ（Joslyn & Dring・抄録）" },
+  { from: "翼負荷 (blade loading)", to: "ハブコーナー剥離", label: "増えると成長（Joslyn & Dring・抄録）" },
+  { from: "静翼 (stator)", to: "ハブコーナー剥離", label: "ハブ側の角で起こる（Joslyn & Dring・抄録）" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
