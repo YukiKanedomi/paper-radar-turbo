@@ -262,9 +262,9 @@ for (const t of topicsCfg.topics) {
   const oaTotal = latest.filter((p) => p.oa).length + classic.filter((p) => p.oa).length;
   if (latest.length === 0) console.log("  ⚠ 最新枠が0件。キーワード/期間を見直す。");
   if (classic.length === 0) console.log("  ⚠ 定番枠が0件。キーワードを見直す。");
-  if (oaTotal === 0) console.log("  ⚠ 全体でOAが0件。最低1件OAの条件を満たせない可能性。");
+  if (oaTotal === 0) console.log("  ⚠ 全体でOAが0件。今号は全件が抄録ベースになる見こみ（休まず、抄録ベースと明記して出す）。");
   console.log(
-    "  ※ 枠(最新/定番)とOA性は独立。最新で抄録・定番でOAも歓迎。最低1件OAを満たしつつ、OA/抄録をバランスよく。",
+    "  ※ 枠(最新/定番)とOA性は独立。最新で抄録・定番でOAも歓迎。OA全文を優先しつつ（必須ではない）、OA/抄録をバランスよく。",
   );
 
   // searchTerms＝実際に使った検索語（配信ノート searchLog にはこれを記録する＝§0）

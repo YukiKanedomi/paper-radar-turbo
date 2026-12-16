@@ -148,6 +148,9 @@ for (let i = 0; i < papers.length; i++) {
       W(`[${scope}] OA全文だが quotes（原文引用）が ${arr(p.quotes).length}/目標2+（逐語不可の出典なら引用しないのが正）`);
     if (arr(p.sections).length < 1)
       W(`[${scope}] OA全文だが sections（章立てウォークスルー）がありません`);
+    // 今号で oa:true（画面に「OA全文」と出る）なのに全文を読んだ跡が無い＝§0 違反の疑い（2026-12-01）。
+    if (isCurrent && arr(p.quotes).length === 0 && arr(p.sections).length === 0)
+      E("[今号] oa:true だが全文を読んだ跡（sections／quotes）がありません。全文を取れず抄録だけで書いたなら oa:false（抄録ベース）にする");
   } else {
     // 抄録ベース(非OA)＝意図的に控えめでよい。最低限：用語数語・概念図1枚。抄録外を足さないことが最優先。
     if (arr(p.terms).length < 3)
@@ -169,8 +172,9 @@ if (meta && meta.currentIssue) {
     if (g.length === 0) continue; // そのトピックは今号に無い（運用上あり得る）
     if (g.length !== 2)
       err(`currentIssue/${k}`, `今号のトピック「${meta.topics[k]}」が ${g.length} 件（各トピック2件固定）`);
+    // OA全文は優先だが必須ではない（2026-12-01 改定）。全文が取れない日は抄録ベース(oa:false)と明記して出す。
     if (!g.some((p) => p.oa === true))
-      err(`currentIssue/${k}`, `今号のトピック「${meta.topics[k]}」に OA全文が1件もありません（必ず1件OA）`);
+      warn(`currentIssue/${k}`, `今号のトピック「${meta.topics[k]}」は全件が抄録ベース（OA全文なし）。配信ノートの intro にその旨を書く`);
     const cl = g.filter((p) => p.stream === "classic").length;
     const la = g.filter((p) => p.stream === "latest").length;
     if (!(cl === 1 && la === 1))
