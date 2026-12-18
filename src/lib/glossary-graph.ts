@@ -497,6 +497,7 @@ export const CATEGORIES: GraphCategory[] = [
       "相対座標系",
       "五孔プローブ",
       "熱線風速計 (hot-wire anemometer)",
+      "二重位相固定平均 (double phase-locked averaging)",
     ],
   },
   {
@@ -632,6 +633,8 @@ export const CATEGORIES: GraphCategory[] = [
       "リング渦 (ring vortex, RV)",
       "端壁境界層 (endwall boundary layer)",
       "コラテラル入口境界層",
+      "二次流れ運動エネルギー (secondary kinetic energy, SKE)",
+      "はく離渦泡 (separation vortex bubble)",
     ],
   },
   {
@@ -1813,6 +1816,11 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "ピッチ・直径比 (jet pitch-to-diameter ratio)", to: "ジェットインピンジメント冷却", label: "小さいと翼幅平均は増え、勾配も増える（Bunker & Metzger・抄録）" },
   { from: "ヌセルト数 (Nusselt number)", to: "ジェットインピンジメント冷却", label: "レイノルズ数のおよそ0.6乗で増える（Bunker & Metzger・抄録）" },
   { from: "感温塗料 (temperature-indicating coating)", to: "ヌセルト数 (Nusselt number)", label: "過渡試験で局所値の分布を測る（Bunker & Metzger・抄録）" },
+  // --- 2026-12-19: 端壁形状の最適化（Martinez-Castro ら 2026）／複数の短い失速セル（Inoue ら・抄録） ---
+  { from: "二次流れ運動エネルギー (secondary kinetic energy, SKE)", to: "二次流れ", label: "二次流れの速度成分が持つエネルギー" },
+  { from: "非軸対称エンドウォールプロファイリング (non-axisymmetric endwall profiling)", to: "馬蹄形渦（horseshoe vortex）", label: "圧力面側の枝の干渉を弱める（Martinez-Castro ら 2026）" },
+  { from: "二重位相固定平均 (double phase-locked averaging)", to: "失速セル", label: "回転に位相をそろえて捉える（Inoue ら・抄録）" },
+  { from: "はく離渦泡 (separation vortex bubble)", to: "失速セル", label: "短いスケールのセルの構造モデル（Inoue ら・抄録）" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
