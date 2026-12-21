@@ -22,6 +22,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "不安定現象",
     color: "#b4451f",
     terms: [
+      "ホップ分岐 (Hopf bifurcation)",
       "失速前の擾乱 (prestall perturbations)",
       "長波長擾乱 (long-length disturbance)",
       "ヘッド曲線のサドル形不安定",
@@ -161,6 +162,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "損失機構",
     color: "#1a5e54",
     terms: [
+      "衝撃波損失 (shock loss)",
       "翼負荷 (blade loading)",
       "チョップド・ウェイク (chopped wake)",
       "壁面損失 (wall loss)",
@@ -265,6 +267,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ要素・装置",
     color: "#4a6fa5",
     terms: [
+      "残留旋回 (residual swirl)",
       "ランプレッサー (rampressor)",
       "静翼 (stator)",
       "相対ハブ径",
@@ -393,6 +396,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "数値解析・手法",
     color: "#7a6a9b",
     terms: [
+      "随伴モード (adjoint mode)",
       "MSRF（移動単一基準座標系）",
       "流れの可視化 (flow visualization)",
       "埋め込み列 (embedded row)",
@@ -1821,6 +1825,10 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "非軸対称エンドウォールプロファイリング (non-axisymmetric endwall profiling)", to: "馬蹄形渦（horseshoe vortex）", label: "圧力面側の枝の干渉を弱める（Martinez-Castro ら 2026）" },
   { from: "二重位相固定平均 (double phase-locked averaging)", to: "失速セル", label: "回転に位相をそろえて捉える（Inoue ら・抄録）" },
   { from: "はく離渦泡 (separation vortex bubble)", to: "失速セル", label: "短いスケールのセルの構造モデル（Inoue ら・抄録）" },
+  { from: "ホップ分岐 (Hopf bifurcation)", to: "渦ロープ (vortex rope)", label: "この系の渦ロープの起こり方（Gesla ら 2026）" },
+  { from: "残留旋回 (residual swirl)", to: "渦ロープ (vortex rope)", label: "部分負荷で残る旋回が渦ロープを支える（Gesla ら 2026）" },
+  { from: "随伴モード (adjoint mode)", to: "線形安定性解析 (linearized stability analysis)", label: "強制への感度（受容性）を測る" },
+  { from: "衝撃波損失 (shock loss)", to: "通路衝撃波 (passage shock)", label: "衝撃波を通る流れで生まれる全圧損失" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();

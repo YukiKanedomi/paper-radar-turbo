@@ -12169,6 +12169,88 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信280件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今日はお休みです。それでも、本文のつもりで開いたファイルが別の文書だったという出来事は、「題名と出典が合っているか」を確かめる大切さを教えてくれました（これは私の感想です）。ファン手前の吸気口で流れがはがれると、ファンの安定性に響くという話は、明日以降また出会えそうなので楽しみにしています。"
+    },
+    {
+      "date": "2026-12-22",
+      "status": "published",
+      "headline": "ドラフトチューブの円すいの開き角を変えると、渦ロープの前ぶれが最も不安定になる角度が約7.85°にあった最新（全文・層流モデル）と、遷音速圧縮機のロータで「流れのふさがり」と損失がどこで生まれるかをレーザーで測った定番（全文）",
+      "intro": "今日は『surge rotating stall』『rotating stall inception spike』『secondary flow endwall turbomachinery』『tip leakage vortex loss』『tip clearance flow loss』『turbomachinery loss mechanisms』（最新枠）と、『tip clearance flow loss』『turbomachinery loss mechanisms』『shock boundary layer interaction compressor』『wake mixing unsteady turbomachinery』『boundary layer transition turbine blade』『corner separation compressor』『blade flutter aeroelasticity』『supercritical CO2 turbomachinery』（定番枠・被引用順1ページ目）で探しました。最新枠は、水力タービン（フランシス水車）のドラフトチューブで、渦がらせん状に揺れ始める条件を調べた2026年のプレプリント（Gesla ら）を、定番枠は、NASAの遷音速圧縮機ローター37をレーザー流速計で測り、ブロッケージと損失の生まれ方を調べた1996年のNASA技術メモ（Suder、博士論文）を選びました。どちらも流れの現象が主役で、今日は2本とも全文を読んで書いた号です。最新枠の候補にはターボ機械のプレプリントが少なく、水力タービンの論文は、検索語のほかに arXiv を流体力学の新着から手で引き直して見つけました（検索の記録に書いています）。",
+      "picked": [
+        {
+          "id": "arxiv:2612.21929",
+          "title": "水力発電用ドラフトチューブにおけるらせん状の渦崩壊：形状と運転点の変化の影響（Gesla ら, 2026・全文）",
+          "why": "部分負荷で水車の出口に残る回転の流れが、ドラフトチューブの中でらせん状の渦ロープになる。その始まる境目を、円すいの開き角・長さ・運転点を変えて層流モデルで調べ、3次元計算で確かめた。開き角には単調でない最小（約7.85°）があった。層流の簡単なモデルで、実機の乱流では境目が変わりうると著者自身が述べている。CC BY 4.0 の著者の図を2枚載せた。"
+        },
+        {
+          "id": "openalex:W277426360",
+          "title": "遷音速軸流圧縮機の流れ場の実験的研究：ブロッケージと損失の発達（Suder, 1996・全文）",
+          "why": "衝撃波・境界層の干渉と、衝撃波・翼端漏れ渦の干渉が、損失と流れのふさがり（ブロッケージ）をどう生むかを、100〜60%の回転数で実測した定番。壁際のブロッケージは中心部の2〜3倍だった。実図は権利の扱いを確かめきれなかったため載せず、流れ方の概念図1枚を添えた。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "見送った候補",
+          "note": "最新枠では、翼端漏れ渦の不安定を調べたタービンの論文（Tong ら 2026）や、失速開始前の境界層の乱れを調べた論文（Liang ら 2026）も OA（SSRN のプレプリント）でしたが、抄録が取得できず（出版社と SSRN は自動取得を拒否、OpenAlex・Crossref・Semantic Scholar にも抄録なし）見送りました。ほかの arXiv 候補は、地球流体や数値手法が中心でした。定番枠では、高揚力の低圧タービンの遷移（Hodson & Howell 2005）などの古典も候補でしたが、今日は全文が読める NASA 報告のほうを選びました。"
+        },
+        {
+          "title": "実図の扱い",
+          "note": "Suder の NASA 報告は、NTRS の記録では「政府による公共利用許可」・第三者素材なしとされていますが、パブリックドメインかどうかを私が断定できなかったため、原文の図は転載しませんでした（原文リンクで見られます）。代わりに、原文4.2.2節の説明に基づく概念図（模式）を1枚載せています。Gesla らの図は CC BY 4.0 なので、2枚を出典つきで載せました。"
+        },
+        {
+          "title": "忠実性チェックの結果",
+          "note": "今日の忠実性チェックは3体でした（2論文を別々に1体ずつ、その後の再検証を2論文まとめて1体）。1回目は、Gesla らで high 1件（円管の長さと領域全体の長さの取り違え）・med 7件・low 3件、Suder で med 3件・low 9件でした。すべて修正し、再検証で Gesla らは問題なし、Suder は med 1件（実図の権利の扱いの根拠）と low 2件でした。med は実図2枚を外して概念図に差し替えることで解消し、low 2件を修正しました。その差し替え後の再々検証はしていません（概念図は原文の説明を図にしたもので、数値は含めていません）。被引用数は、確かめた値が単一でないため出していません。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery",
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms"
+            ],
+            "hits": 24,
+            "note": "最新枠は24件（OA 19／抄録 5）。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 1ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 3／抄録 11）。"
+          },
+          {
+            "name": "arXiv（手で追加した検索・物理.流体力学の新着順）",
+            "scope": "collect.mjs の出力に水力ターボ機械の候補が無かったため、タイトル・抄録に右の語を含む新着を引き直した",
+            "terms": [
+              "compressor",
+              "turbine",
+              "turbomachinery",
+              "cavitation",
+              "impeller",
+              "cascade"
+            ],
+            "hits": 15,
+            "note": "取得は新着順の上限15件。今日の最新枠の論文（Gesla ら）はここで見つけたもので、collect.mjs の候補一覧には入っていません。"
+          }
+        ],
+        "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信の280件は候補から除いています。"
+      },
+      "afterword": "— 編集担当より：ドラフトチューブの論文で、「流れの減速が最も強くなる形は、渦崩壊が最も起きやすい形でもある」という一文があり、なるほどと思いました。出口で流れを減速して圧力を取り戻すのが管の役目なのに、そのいちばん働く形が、らせん状の渦の揺れにも近いということのようです。ただ、これは流れがなめらかな層流の簡単なモデルでの計算で、実機の乱流の水車にそのまま当てはまる数字ではない、と著者自身が断っています。もう1本のNASAの博士論文では、羽根の先の壁際のブロッケージが中心部の2〜3倍という数字が印象に残りました。流れの通り道は、羽根の間の中心部より、壁の近くで窮屈になっているようです。どちらも今日は全文を読んで書きましたが、細部は原文でお確かめください。"
     }
   ]
 }
