@@ -280,6 +280,7 @@ export const CATEGORIES: GraphCategory[] = [
       "翼列密度 (cascade density)",
       "非定常軸力 (unsteady axial force)",
       "インテーク (intake)",
+      "吸込み式インテーク (aspirated intake)",
       "インテーク前縁（リップ）",
       "スピナ (spinner)",
       "横風 (crosswind)",
@@ -296,6 +297,8 @@ export const CATEGORIES: GraphCategory[] = [
       "遠心圧縮機",
       "遠心ポンプ",
       "セミオープン羽根車 (semi-open impeller)",
+      "スプリッタ翼 (splitter blade)",
+      "アコースティックエミッション (AE)",
       "遷音速圧縮機ロータ (transonic compressor rotor)",
       "遷音速圧縮機段 (transonic compressor stage)",
       "部分回転数 (part speed)",
@@ -1829,6 +1832,10 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "残留旋回 (residual swirl)", to: "渦ロープ (vortex rope)", label: "部分負荷で残る旋回が渦ロープを支える（Gesla ら 2026）" },
   { from: "随伴モード (adjoint mode)", to: "線形安定性解析 (linearized stability analysis)", label: "強制への感度（受容性）を測る" },
   { from: "衝撃波損失 (shock loss)", to: "通路衝撃波 (passage shock)", label: "衝撃波を通る流れで生まれる全圧損失" },
+  { from: "吸込み式インテーク (aspirated intake)", to: "インテーク (intake)", label: "解析・試験条件の一つ" },
+  { from: "スプリッタ翼 (splitter blade)", to: "遠心ポンプ", label: "羽根車の形状要素" },
+  { from: "アコースティックエミッション (AE)", to: "キャビテーション初生 (cavitation inception)", label: "検出手段" },
+  { from: "NPSH（有効吸込みヘッド）", to: "キャビテーション", label: "余裕が小さいと発生" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
