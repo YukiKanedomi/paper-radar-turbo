@@ -267,6 +267,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ要素・装置",
     color: "#4a6fa5",
     terms: [
+      "圧縮機間ダクト (inter-compressor duct, ICD)",
+      "ストラット (strut)",
       "残留旋回 (residual swirl)",
       "ランプレッサー (rampressor)",
       "静翼 (stator)",
@@ -840,6 +842,11 @@ export const CATEGORIES: GraphCategory[] = [
 ];
 
 export const CURATED_EDGES: CuratedEdge[] = [
+  // --- 圧縮機間ダクトと低圧タービン（2026-12-25） ---
+  { from: "圧縮機間ダクト (inter-compressor duct, ICD)", to: "逆圧力勾配 (adverse pressure gradient)", label: "曲がりで生じる" },
+  { from: "ストラット (strut)", to: "馬蹄形渦（horseshoe vortex）", label: "根元に生じる" },
+  { from: "拡散係数 (diffusion factor)", to: "逆圧力勾配 (adverse pressure gradient)", label: "減速の強さの目安" },
+  { from: "再付着", to: "混合損失", label: "過程の混合で損失（Coull ら 2010）" },
   { from: "失速前の擾乱 (prestall perturbations)", to: "回転失速", label: "成長して発達" },
   { from: "失速前の擾乱 (prestall perturbations)", to: "サージ", label: "成長して発達" },
   { from: "弱減衰モード (lightly damped mode)", to: "失速前の擾乱 (prestall perturbations)", label: "成長しうる" },

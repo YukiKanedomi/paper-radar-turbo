@@ -12379,6 +12379,87 @@
         "note": "検索語は日替わりローテーションで自動選択されたものをそのまま記録しています。定番枠は被引用順3ページ目です。既配信284件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今回『なるほど』と思ったのは、渦がたくさん出て派手に見える状態が、よく働いている状態とは限らないところでした。風車の計算では、派手なほうの出力はほんのわずかでした（比べた2つの条件での話です）。見た目のにぎやかさと中身は別なのだなと感じました（これは私の感想です）。"
+    },
+    {
+      "date": "2026-12-25",
+      "status": "published",
+      "headline": "急に曲げた圧縮機の間の通路で、定常の数値計算が損失を大きく見積もりすぎた最新（全文）と、低圧タービン翼の速度のピーク位置を平板で比べた定番（抄録ベース）",
+      "intro": "今日は圧縮機・タービン・二次流れまわりの言葉でさがしました。最新枠の自動収集には、全文を読めて流れが主役の手ごろな候補が少なく、ライセンスが CC BY の新しい論文を OpenAlex で追加でさがして、ドイツ航空宇宙センター（DLR）の公開リポジトリで全文が読める論文を選びました。定番は抄録だけを確かめられたので、抄録ベースで紹介しています。",
+      "picked": [
+        {
+          "id": "doi:10.1017/aer.2026.10216",
+          "title": "きわめて急勾配の圧縮機間ダクトの実験的調査（Fritz ら 2026）",
+          "why": "流れの剥離と損失が主役で、実測と計算の食い違いがはっきり書かれています。CC BY 4.0 の全文が読めて、実図も載せられました。"
+        },
+        {
+          "id": "doi:10.1115/1.3192149",
+          "title": "低圧タービンのための速度分布（Coull ら 2010）",
+          "why": "翼の上の剥離と再付着、後流との干渉という流れの基本がまとまった定番枠の論文です。抄録ベースです。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "見送った候補",
+          "note": "最新枠の「シュラウドのラビリンスシールをもつ低圧タービンのフラッター」（CC BY）は、出版社のページが自動取得を受けつけず全文を取れなかったため、今回は見送りました。arXiv 由来の候補は、今日の自動収集には入りませんでした。"
+        },
+        {
+          "title": "忠実性チェック",
+          "note": "1回目は2本とも言いすぎや抜けの指摘（中程度4件・軽微4件）があり、直して2回目で2本とも通りました。2回目に残った軽微な指摘2件（low 指摘 2 件）も修正しています。1回目の軽微4件も修正済みです。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics",
+              "surge rotating stall",
+              "rotating stall inception spike",
+              "secondary flow endwall turbomachinery"
+            ],
+            "hits": 10,
+            "note": "最新枠は10件（OA 5／抄録 5）。arXiv 由来は0件で、あとで直接問い合わせると回数制限の応答でした。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 1ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade",
+              "corner separation compressor",
+              "blade flutter aeroelasticity",
+              "supercritical CO2 turbomachinery",
+              "wind turbine wake aerodynamics",
+              "film cooling turbine heat transfer",
+              "inlet distortion fan aerodynamics"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 5／抄録 9）。"
+          },
+          {
+            "name": "OpenAlex（追加検索・CC BY）",
+            "scope": "2026年7月以降・CC BY の論文",
+            "terms": [
+              "centrifugal compressor stall",
+              "axial compressor tip leakage flow",
+              "turbine secondary flow endwall",
+              "rotating stall inception",
+              "turbine cascade loss measurement",
+              "compressor corner separation",
+              "centrifugal compressor surge",
+              "transonic fan shock boundary layer",
+              "labyrinth seal flutter"
+            ],
+            "hits": 51,
+            "note": "全文を読める新しい流れの論文をさがすための手動の追加検索です。各語で上位8件まで取り、重複と配信済みを除いた件数です。"
+          }
+        ],
+        "note": "自動収集の検索語は日替わりローテーションのものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信286件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：今回『なるほど』と思ったのは、計算が「もっと損をするはず」と言っていた通路が、測ってみるとそこまで損をしていなかったところです。計算だけを信じると、まだ短くできる余地を見逃すかもしれない、と著者は書いています。測って確かめることの大事さを感じました（これは私の感想です）。"
     }
   ]
 }
