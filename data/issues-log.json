@@ -12460,6 +12460,86 @@
         "note": "自動収集の検索語は日替わりローテーションのものをそのまま記録しています。定番枠は被引用順1ページ目です。既配信286件は候補から除外済みです。"
       },
       "afterword": "— 編集担当より：今回『なるほど』と思ったのは、計算が「もっと損をするはず」と言っていた通路が、測ってみるとそこまで損をしていなかったところです。計算だけを信じると、まだ短くできる余地を見逃すかもしれない、と著者は書いています。測って確かめることの大事さを感じました（これは私の感想です）。"
+    },
+    {
+      "date": "2026-12-26",
+      "status": "published",
+      "headline": "衝撃波の足あとを光る塗料で測った研究と、圧縮機の中の混ざり方を調べた定番",
+      "intro": "最新は、遷音速の低圧タービン翼列で衝撃波と熱の伝わり方を同時に測った論文（全文）です。定番は、多段圧縮機の高さ方向の混ざり合いの原因を調べた1986年の論文（抄録ベース）です。",
+      "picked": [
+        {
+          "id": "doi:10.1088/1361-6501/aebb59",
+          "title": "遷音速タービン翼列の衝撃波・境界層干渉を感温塗料で計測（Bitter & Kožulović 2026）",
+          "why": "衝撃波と境界層という流れの現象が主役で、CC BY 4.0 の全文が読め、実図も載せられました。"
+        },
+        {
+          "id": "doi:10.1115/1.3262019",
+          "title": "多段軸流圧縮機のスパン方向混合（Gallimore & Cumpsty 1986）",
+          "why": "圧縮機の流れの基本を扱う定番で、抄録に結論がはっきり書かれています。抄録ベースです。"
+        }
+      ],
+      "aside": [
+        {
+          "title": "見送った候補",
+          "note": "最新枠のキャビテーションするインデューサの論文（Wall ら 2026、CC BY）は、出版社のページがロボット確認の画面を返したため全文を取らず、今回は見送りました。そのため、全文を読める論文を追加で検索して選んでいます。"
+        },
+        {
+          "title": "忠実性チェック",
+          "note": "1回目は2本に中程度の指摘が各1件と軽微な指摘11件があり、直して2回目で2本とも通りました。1回目の low 11 件と2回目の low 1 件はすべて修正しています。"
+        }
+      ],
+      "searchLog": {
+        "sources": [
+          {
+            "name": "arXiv + OpenAlex（最新枠）",
+            "scope": "プレプリント＋発行日の新しい順・直近数年（OA/抄録 混在）",
+            "terms": [
+              "tip leakage vortex loss",
+              "tip clearance flow loss",
+              "turbomachinery loss mechanisms",
+              "shock boundary layer interaction compressor",
+              "wake mixing unsteady turbomachinery",
+              "boundary layer transition turbine blade"
+            ],
+            "hits": 24,
+            "note": "最新枠は24件（OA 18／抄録 6）。うち arXiv 14件、OpenAlex 10件。"
+          },
+          {
+            "name": "OpenAlex（定番枠・被引用順 2ページ目）",
+            "scope": "被引用数の多い順・分野ガードあり（OA/抄録 混在）",
+            "terms": [
+              "diffuser stall pressure recovery",
+              "cavitation pump impeller",
+              "rotor stator interaction unsteady",
+              "centrifugal compressor aerodynamics",
+              "axial compressor aerodynamics",
+              "turbine aerodynamics",
+              "surge rotating stall",
+              "rotating stall inception spike"
+            ],
+            "hits": 14,
+            "note": "定番枠は14件（OA 3／抄録 11）。"
+          },
+          {
+            "name": "OpenAlex（追加検索・OA）",
+            "scope": "2026年8月以降のオープンアクセス論文",
+            "terms": [
+              "centrifugal compressor stall",
+              "axial compressor tip leakage",
+              "turbine secondary flow loss cascade",
+              "cavitation inducer experiment",
+              "transonic compressor shock boundary layer",
+              "rotating stall experiment",
+              "turbine cascade measurement loss",
+              "diffuser separation experiment"
+            ],
+            "hits": 38,
+            "note": "全文を素直に読める論文をさがすための手動の追加検索です。各語で上位10件まで取り、配信済み・重複と、全文の自動取得が難しそうな掲載先を除いた件数です。流体以外の論文も混じっています。"
+          }
+        ],
+        "note": "自動収集の検索語は日替わりローテーションのものをそのまま記録しています。定番枠は被引用順2ページ目です。既配信288件は候補から除外済みです。"
+      },
+      "afterword": "— 編集担当より：今回『なるほど』と思ったのは、翼の上の約2 kHz のはっきりした揺れを、著者が衝撃波そのものの不安定ではなく風洞の通り道の音の響きだろうと読んでいるところです。きれいな信号が出ても、どこから来たのかは別に考えないといけないのだなと感じました（これは私の感想です）。"
     }
   ]
 }

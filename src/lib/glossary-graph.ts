@@ -162,6 +162,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "損失機構",
     color: "#1a5e54",
     terms: [
+      "スパン方向混合 (spanwise mixing)",
       "衝撃波損失 (shock loss)",
       "翼負荷 (blade loading)",
       "チョップド・ウェイク (chopped wake)",
@@ -401,6 +402,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "数値解析・手法",
     color: "#7a6a9b",
     terms: [
+      "トレーサガス法 (tracer gas technique)",
       "随伴モード (adjoint mode)",
       "MSRF（移動単一基準座標系）",
       "流れの可視化 (flow visualization)",
@@ -651,6 +653,9 @@ export const CATEGORIES: GraphCategory[] = [
     label: "遷移・伝熱",
     color: "#8f5a6d",
     terms: [
+      "発光式感温塗料 (TSP, temperature-sensitive paint)",
+      "断熱壁温度 (adiabatic wall temperature)",
+      "回復係数 (recovery factor)",
       "アンチボーテックス孔 (antivortex hole)",
       "噴流の剥離 (jet separation)",
       "フィルム効率 (film effectiveness)",
@@ -806,6 +811,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "乱流理論・カスケード",
     color: "#2f7f8f",
     terms: [
+      "乱流拡散 (turbulent diffusion)",
       "負の生産 (negative production)",
       "圧力輸送 (pressure transport)",
       "三波相互作用 (triadic interaction)",
@@ -842,6 +848,11 @@ export const CATEGORIES: GraphCategory[] = [
 ];
 
 export const CURATED_EDGES: CuratedEdge[] = [
+  { from: "発光式感温塗料 (TSP, temperature-sensitive paint)", to: "対流熱伝達係数", label: "表面温度の測定から算出" },
+  { from: "回復係数 (recovery factor)", to: "断熱壁温度 (adiabatic wall temperature)", label: "壁温の上がり方を無次元で表す" },
+  { from: "乱流拡散 (turbulent diffusion)", to: "スパン方向混合 (spanwise mixing)", label: "主な仕組み（Gallimore & Cumpsty の抄録）" },
+  { from: "トレーサガス法 (tracer gas technique)", to: "スパン方向混合 (spanwise mixing)", label: "混ざり方を直接調べる" },
+  { from: "スパン方向混合 (spanwise mixing)", to: "多段軸流圧縮機", label: "本質的な性質（同抄録）" },
   // --- 圧縮機間ダクトと低圧タービン（2026-12-25） ---
   { from: "圧縮機間ダクト (inter-compressor duct, ICD)", to: "逆圧力勾配 (adverse pressure gradient)", label: "曲がりで生じる" },
   { from: "ストラット (strut)", to: "馬蹄形渦（horseshoe vortex）", label: "根元に生じる" },
