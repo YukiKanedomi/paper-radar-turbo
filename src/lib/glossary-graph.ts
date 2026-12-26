@@ -234,6 +234,7 @@ export const CATEGORIES: GraphCategory[] = [
       "内部ギャップせん断流れ (internal gap shear flow)",
       "吐出し係数 (discharge coefficient)",
       "スキーラチップ (squealer tip)",
+      "キャビティチップ (cavity tip)",
       "凹み型翼端 (recessed tip)",
       "キャビティ渦 (cavity vortex)",
       "ヌセルト数 (Nusselt number)",
@@ -322,6 +323,7 @@ export const CATEGORIES: GraphCategory[] = [
       "臨界レイノルズ数",
       "摩擦レイノルズ数 (Re_τ)",
       "マッハ数 (Mach number)",
+      "音速線 (sonic line)",
       "蛇行ディフューザ (serpentine diffuser)",
       "空力インタフェース面 (AIP)",
       "圧力回復 (pressure recovery)",
@@ -1856,6 +1858,10 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "スプリッタ翼 (splitter blade)", to: "遠心ポンプ", label: "羽根車の形状要素" },
   { from: "アコースティックエミッション (AE)", to: "キャビテーション初生 (cavitation inception)", label: "検出手段" },
   { from: "NPSH（有効吸込みヘッド）", to: "キャビテーション", label: "余裕が小さいと発生" },
+  { from: "音速線 (sonic line)", to: "マッハ数 (Mach number)", label: "マッハ数が1になる位置" },
+  { from: "特性曲線法 (method of characteristics, MOC)", to: "マッハ数 (Mach number)", label: "マッハ角で決まる線に沿って超音速流を解く" },
+  { from: "キャビティチップ (cavity tip)", to: "翼端漏れ流れ (tip leakage flow)", label: "先端形状で抑制（Krishnababu ら 2008 の計算）" },
+  { from: "キャビティチップ (cavity tip)", to: "スキーラチップ (squealer tip)", label: "両側に縁を立てた二重スキーラの形" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
