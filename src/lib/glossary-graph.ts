@@ -111,6 +111,11 @@ export const CATEGORIES: GraphCategory[] = [
       "境界層吸込み (boundary layer ingestion, BLI)",
       "チョーク (choking)",
       "回転不安定現象 (rotating instabilities)",
+      "狭帯域騒音 (narrow-band noise)",
+      "広帯域騒音 (broadband noise)",
+      "主衝撃波 (main shockwave)",
+      "剥離の呼吸 (separation breathing)",
+      "絞り込み (throttling)",
       "圧縮機長さ半径比",
       "空力弾性不安定",
       "失速誘起振動",
@@ -562,6 +567,7 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ制御・剥離",
     color: "#b9763a",
     terms: [
+      "乱流発生器 (turbulence generator)",
       "頑健制御 (robust control)",
       "リブレット (riblet)",
       "アクティブ制御ケーシングトリートメント (ACCT)",
@@ -1876,6 +1882,15 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "前縁こぼれ (leading-edge spillage)", to: "スパイク型回転失速", label: "引き金の一つ" },
   { from: "Liutex法 (Liutex method)", to: "翼端漏れ渦", label: "渦構造の解析に用いる" },
   { from: "対向回転軸流圧縮機 (counter-rotating axial-flow compressor, CRAC)", to: "失速開始 (stall inception)", label: "翼端すきまの影響を調べた対象（2026年の論文の抄録）" },
+  // --- 翼端すきま騒音（Kameier & Neise 1997）と、絞りに対する超音速翼列の衝撃波応答（Song ら 2026）。いずれも抄録ベース（2026-12-29） ---
+  { from: "チップクリアランス (tip clearance, TC)", to: "広帯域騒音 (broadband noise)", label: "拡大すると増える（文献既報とされる）" },
+  { from: "回転不安定現象 (rotating instabilities)", to: "狭帯域騒音 (narrow-band noise)", label: "すきま騒音と結びつく（抄録）" },
+  { from: "逆流（backflow）", to: "回転不安定現象 (rotating instabilities)", label: "すきま内の逆流条件のときだけ現れる（抄録）" },
+  { from: "乱流発生器 (turbulence generator)", to: "回転不安定現象 (rotating instabilities)", label: "すきまに入れると騒音が消えた（抄録）" },
+  { from: "スロットル弁", to: "絞り込み (throttling)", label: "弁で絞りを与える" },
+  { from: "絞り込み (throttling)", to: "衝撃波振動", label: "強めると応答の主役が入れ替わる（抄録）" },
+  { from: "主衝撃波 (main shockwave)", to: "衝撃波振動", label: "弱い絞りでの応答を支配（抄録）" },
+  { from: "動的モード分解 (DMD)", to: "剥離の呼吸 (separation breathing)", label: "渦度の支配的モードが特徴づけた（抄録）" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
