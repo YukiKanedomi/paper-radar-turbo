@@ -69,6 +69,10 @@ export const CATEGORIES: GraphCategory[] = [
       "失速境界",
       "トルネード型渦",
       "非同期振動 (NSV)",
+      "径方向渦 (radial vortex)",
+      "ブリスク (blisk)",
+      "前縁こぼれ (leading-edge spillage)",
+      "対向回転軸流圧縮機 (counter-rotating axial-flow compressor, CRAC)",
       "動的失速",
       "動的失速渦 (dynamic stall vortex)",
       "静止失速角 (static stall angle, α_ss)",
@@ -404,6 +408,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "数値解析・手法",
     color: "#7a6a9b",
     terms: [
+      "半解析モデル (semi-analytical model)",
+      "Liutex法 (Liutex method)",
       "トレーサガス法 (tracer gas technique)",
       "随伴モード (adjoint mode)",
       "MSRF（移動単一基準座標系）",
@@ -1862,6 +1868,14 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "特性曲線法 (method of characteristics, MOC)", to: "マッハ数 (Mach number)", label: "マッハ角で決まる線に沿って超音速流を解く" },
   { from: "キャビティチップ (cavity tip)", to: "翼端漏れ流れ (tip leakage flow)", label: "先端形状で抑制（Krishnababu ら 2008 の計算）" },
   { from: "キャビティチップ (cavity tip)", to: "スキーラチップ (squealer tip)", label: "両側に縁を立てた二重スキーラの形" },
+  // --- 非同期振動のロックインと、対向回転圧縮機の失速開始（2026-12-28） ---
+  { from: "径方向渦 (radial vortex)", to: "非同期振動 (NSV)", label: "翼振動とロックインする擾乱（実験で観察）" },
+  { from: "ロックイン (lock-in)", to: "非同期振動 (NSV)", label: "擾乱と翼振動がそろって始まる" },
+  { from: "ブリスク (blisk)", to: "非同期振動 (NSV)", label: "機械的減衰が小さく、起きやすい" },
+  { from: "半解析モデル (semi-analytical model)", to: "非同期振動 (NSV)", label: "設計初期の簡易な予測に使う" },
+  { from: "前縁こぼれ (leading-edge spillage)", to: "スパイク型回転失速", label: "引き金の一つ" },
+  { from: "Liutex法 (Liutex method)", to: "翼端漏れ渦", label: "渦構造の解析に用いる" },
+  { from: "対向回転軸流圧縮機 (counter-rotating axial-flow compressor, CRAC)", to: "失速開始 (stall inception)", label: "翼端すきまの影響を調べた対象（2026年の論文の抄録）" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
