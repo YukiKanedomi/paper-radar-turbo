@@ -278,6 +278,8 @@ export const CATEGORIES: GraphCategory[] = [
     label: "流れ要素・装置",
     color: "#4a6fa5",
     terms: [
+      "エルボ入口管 (elbow inlet pipe)",
+      "環状翼列 (annular cascade)",
       "圧縮機間ダクト (inter-compressor duct, ICD)",
       "ストラット (strut)",
       "残留旋回 (residual swirl)",
@@ -522,6 +524,9 @@ export const CATEGORIES: GraphCategory[] = [
       "五孔プローブ",
       "熱線風速計 (hot-wire anemometer)",
       "二重位相固定平均 (double phase-locked averaging)",
+      "位相ドップラー計測 (PDA)",
+      "レーザードップラー流速計 (laser Doppler anemometry, LDA)",
+      "速度均一度指数 (velocity uniformity index)",
     ],
   },
   {
@@ -1891,6 +1896,12 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "絞り込み (throttling)", to: "衝撃波振動", label: "強めると応答の主役が入れ替わる（抄録）" },
   { from: "主衝撃波 (main shockwave)", to: "衝撃波振動", label: "弱い絞りでの応答を支配（抄録）" },
   { from: "動的モード分解 (DMD)", to: "剥離の呼吸 (separation breathing)", label: "渦度の支配的モードが特徴づけた（抄録）" },
+  // --- エルボ入口と遠心圧縮機（Huang ら）／環状翼列の三次元流れ（Schulz & Gallus 1988）。いずれも抄録ベース（2026-12-30） ---
+  { from: "エルボ入口管 (elbow inlet pipe)", to: "吸気歪み (inlet distortion)", label: "入口の流れ場を歪ませる（抄録）" },
+  { from: "速度均一度指数 (velocity uniformity index)", to: "吸気歪み (inlet distortion)", label: "流れの一様さを表す指標" },
+  { from: "位相ドップラー計測 (PDA)", to: "レーザードップラー流速計 (laser Doppler anemometry, LDA)", label: "から発展した計測法" },
+  { from: "環状翼列 (annular cascade)", to: "ハブコーナー剥離", label: "その三次元流れを実験で調べた（抄録）" },
+  { from: "入射角", to: "翼負荷 (blade loading)", label: "大きくすると負荷が増す" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
