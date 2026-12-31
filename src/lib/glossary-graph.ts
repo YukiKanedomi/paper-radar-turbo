@@ -173,6 +173,10 @@ export const CATEGORIES: GraphCategory[] = [
     terms: [
       "スパン方向混合 (spanwise mixing)",
       "衝撃波損失 (shock loss)",
+      "自由流損失 (free-stream loss)",
+      "全損失係数 (total loss coefficient)",
+      "内部損失 (internal loss)",
+      "外部損失 (external loss)",
       "翼負荷 (blade loading)",
       "チョップド・ウェイク (chopped wake)",
       "壁面損失 (wall loss)",
@@ -462,6 +466,7 @@ export const CATEGORIES: GraphCategory[] = [
       "直接シミュレーションモンテカルロ法 (DSMC)",
       "線形安定性理論 (LST)",
       "全周非定常RANS (full-annulus URANS)",
+      "流束保存平均 (flux-preserving averaging)",
       "RANS（レイノルズ平均ナビエ・ストークス）",
       "壁関数 (wall function)",
       "全周計算 (full-annulus simulation)",
@@ -535,6 +540,9 @@ export const CATEGORIES: GraphCategory[] = [
     color: "#8a6d3b",
     terms: [
       "ミーンライン解析 (meanline analysis)",
+      "ロタルピー (rothalpy)",
+      "スリップ (slip)",
+      "設計点 (design point)",
       "オフデザイン運転 (off-design operation)",
       "推進効率",
       "ポテンシャル理論 (potential theory)",
@@ -1902,6 +1910,13 @@ export const CURATED_EDGES: CuratedEdge[] = [
   { from: "位相ドップラー計測 (PDA)", to: "レーザードップラー流速計 (laser Doppler anemometry, LDA)", label: "から発展した計測法" },
   { from: "環状翼列 (annular cascade)", to: "ハブコーナー剥離", label: "その三次元流れを実験で調べた（抄録）" },
   { from: "入射角", to: "翼負荷 (blade loading)", label: "大きくすると負荷が増す" },
+  // --- 遷音速圧縮機の衝撃波損失（Miller ら 1961）／3次元RANSからのミーンライン空力量の取り出し（Soukhmane & Schiffmann 2026）。いずれも抄録ベース（2027-01-01） ---
+  { from: "自由流損失 (free-stream loss)", to: "衝撃波損失 (shock loss)", label: "通路を横切る衝撃波の損失をこう呼ぶ（抄録）" },
+  { from: "衝撃波損失 (shock loss)", to: "全損失係数 (total loss coefficient)", label: "翼型損失と足し合わせて見積もる（抄録）" },
+  { from: "衝撃波境界層干渉 (SBLI)", to: "衝撃波損失 (shock loss)", label: "実測の損失分布に干渉の影響が現れる（抄録）" },
+  { from: "流束保存平均 (flux-preserving averaging)", to: "ブロッケージ (blockage)", label: "算出に使う（抄録）" },
+  { from: "ロタルピー (rothalpy)", to: "外部損失 (external loss)", label: "その生成が根本原因として切り分けられた（抄録）" },
+  { from: "内部損失 (internal loss)", to: "エントロピー生成", label: "領域ごとの生成量で対応づける（抄録）" },
 ];
 
 const CAT_OF = new Map<string, GraphCategory>();
